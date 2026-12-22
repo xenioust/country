@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id" style="color-scheme:dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tips</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Figtree','system-ui','sans-serif']}}}}</script>
+<style type="text/tailwindcss">
+.link{@apply text-sm font-medium text-neutral-400 hover:text-white transition-colors}
+.dark-btn{@apply text-sm font-semibold bg-neutral-100 text-neutral-900 rounded-lg px-4 py-2 hover:bg-neutral-300}
+.seg{@apply text-sm px-3 py-1 rounded-md text-neutral-400 aria-pressed:bg-neutral-700 aria-pressed:text-white aria-pressed:shadow-sm}
+.sw{@apply relative shrink-0 w-9 h-5 rounded-full bg-neutral-700 transition-colors aria-checked:bg-neutral-100 after:absolute after:top-0.5 after:left-0.5 after:w-4 after:h-4 after:rounded-full after:bg-white after:transition-transform aria-checked:after:bg-neutral-900 aria-checked:after:translate-x-4}
+</style>
+</head>
+<body class="font-sans bg-neutral-950 text-neutral-100 antialiased pb-28">
+<div class="max-w-3xl mx-auto px-5">
+  <header class="masuk pt-14 pb-10">
+    <div class="flex items-center gap-5 mb-10">
+      <b class="mr-auto">Tips</b><button id="ulang" class="link">Muat ulang</button><button id="tambah" class="link">Tambah</button>
+      <label class="link cursor-pointer">Import<input id="import" type="file" accept=".json" class="sr-only"></label>
+      <button id="buka" class="dark-btn">Export</button>
+    </div>
+    <p class="text-6xl font-semibold tracking-tighter tabular-nums"><span id="angka">0</span><span id="total" class="text-neutral-600"></span></p>
+    <p id="info" class="text-neutral-500 mt-1">Memuat data…</p>
+    <div class="h-px bg-neutral-800 mt-6"><div id="bar" class="h-px bg-neutral-100 w-0"></div></div>
+  </header>
+
+  <div class="masuk sticky top-0 z-10 bg-neutral-950/90 backdrop-blur py-3 border-b border-neutral-800 flex flex-wrap items-center gap-3">
+    <input id="cari" type="search" placeholder="Cari judul artikel" class="flex-1 min-w-[200px] bg-transparent py-1 outline-none placeholder:text-neutral-400">
+    <div class="flex bg-neutral-800 rounded-lg p-0.5">
+      <button class="seg" data-f="" aria-pressed="true">Semua</button>
+      <button class="seg" data-f="on" aria-pressed="false">On</button>
+      <button class="seg" data-f="off" aria-pressed="false">Off</button>
+    </div>
+    <label class="w-full flex items-center gap-3 text-sm font-medium text-neutral-400 cursor-pointer">
+      <input id="pilihSemua" type="checkbox" class="w-4 h-4 accent-neutral-100">
+      <span id="labelSemua">Pilih semua</span>
+    </label>
+  </div>
+  <main id="daftar"></main>
+  <p id="kosong" class="hidden text-center text-neutral-400 py-16">Tidak ada yang cocok. Ubah pencarian atau filter.</p>
+</div>
+
+<div id="aksi" class="invisible fixed bottom-5 inset-x-0 mx-auto w-max max-w-[94vw] flex items-center gap-4 rounded-xl bg-neutral-800 border border-neutral-700 text-white text-sm px-5 py-3 shadow-2xl">
+  <span id="terpilih"></span>
+  <button data-set="on" class="font-semibold">Aktifkan</button>
+  <button data-set="off" class="font-semibold">Nonaktifkan</button>
+  <button id="batal" class="text-neutral-400">Batal</button>
+</div>
+
+<div id="modal" class="hidden fixed inset-0 z-50 items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+<div role="dialog" aria-modal="true" aria-labelledby="judulEkspor" class="flex flex-col w-full max-w-[640px] max-h-full overflow-hidden rounded-2xl bg-neutral-900 border border-neutral-800 shadow-2xl">
+  <div class="shrink-0 flex items-start gap-4 px-5 pt-5">
+    <div class="mr-auto">
+      <h2 id="judulEkspor" class="text-lg font-semibold">Export data</h2>
+      <p id="ket" class="text-sm text-neutral-500"></p>
+    </div>
+    <button id="tutup" aria-label="Tutup" class="w-8 h-8 -mr-1 rounded-lg text-xl text-neutral-400 hover:bg-neutral-800 hover:text-white">&times;</button>
+  </div>
+  <div class="shrink-0 grid grid-cols-2 sm:grid-cols-4 gap-1 bg-neutral-800 rounded-xl p-1 mx-5 mt-4">
+    <button class="seg fmt" data-v="full" aria-pressed="true">Lengkap</button>
+    <button class="seg fmt" data-v="ringkas" aria-pressed="false">Ringkas</button>
+    <button class="seg fmt" data-v="on" aria-pressed="false">Hanya on</button>
+    <button class="seg fmt" data-v="off" aria-pressed="false">Hanya off</button>
+  </div>
+  <div class="min-h-0 flex flex-col mx-5 mt-3 rounded-xl border border-neutral-800 overflow-hidden">
+    <div class="shrink-0 flex items-center gap-3 border-b border-neutral-800 px-4 py-2">
+      <span id="namaFile" class="mr-auto truncate text-xs font-medium"></span>
+      <span id="ukuran" class="shrink-0 text-xs text-neutral-400 tabular-nums"></span>
+    </div>
+    <pre id="pratinjau" tabindex="0" class="h-[360px] min-h-0 overflow-auto bg-neutral-950 p-4 text-xs leading-5 text-neutral-500"></pre>
+  </div>
+  <div class="shrink-0 flex justify-end gap-2 p-5">
+    <button id="salin" class="text-sm font-semibold rounded-lg border border-neutral-700 px-4 py-2 min-w-[96px] hover:bg-neutral-800">Salin</button>
+    <button id="unduh" class="dark-btn">Unduh JSON</button>
+  </div>
+</div>
+</div>
+
+<div id="edit" class="hidden fixed inset-0 z-50 items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+<form role="dialog" aria-modal="true" aria-labelledby="judulEdit" class="w-full max-w-[520px] max-h-full overflow-auto rounded-2xl bg-neutral-900 border border-neutral-800 shadow-2xl p-5 space-y-3">
+  <h2 id="judulEdit" class="text-lg font-semibold"></h2><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Kategori</span><input name="kat" type="text" required list="kats" class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Judul (Indonesia)</span><input name="title" type="text" required class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Judul (English)</span><input name="title_en" type="text"  class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Link artikel</span><input name="link" type="url" required class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Link gambar</span><input name="image" type="url"  class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><label class="block text-xs font-medium text-neutral-400 space-y-1"><span>Tanggal</span><input name="date" type="date" required class="w-full rounded-lg bg-neutral-800 px-3 py-2 text-sm outline-none focus:ring-1 focus:ring-neutral-500"></label><datalist id="kats"></datalist>
+  <div class="flex justify-end gap-2 pt-2">
+    <button type="button" id="hapus" class="mr-auto text-sm font-semibold text-rose-400">Hapus</button>
+    <button type="button" id="tutupEdit" class="link px-3">Batal</button>
+    <button class="dark-btn">Simpan</button>
+  </div>
+</form>
+</div>
+
+<script>
+const URL_DATA='https://xenioust.github.io/country/tips.json', KUNCI='draf-tips';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const D=matchMedia('(prefers-reduced-motion: reduce)').matches?0:1;
+const CHEVRON='<svg class="chev w-4 h-4 text-neutral-400" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let data, filter='', aktif=null, format='full', hitung={v:0};
+const pilih=new Set(), tutupan=new Set();
+const semua=()=>data.categories.flatMap(k=>k.posts);
+const salinan=()=>structuredClone(data);
+
+function bangun(){
+  $('#daftar').innerHTML=data.categories.map((k,i)=>`
+  <section class="masuk border-b border-neutral-800" data-i="${i}">
+    <div class="flex items-center gap-3 py-4">
+      <button class="judul flex items-center gap-3 mr-auto text-left" aria-expanded="${!tutupan.has(k.name)}">${CHEVRON}<b class="text-lg font-semibold">${esc(k.name)}</b><span class="jml text-sm text-neutral-400 tabular-nums"></span></button>
+      <button class="sw kat" role="switch" aria-label="Status kategori ${esc(k.name)}"></button>
+    </div>
+    <div class="isi overflow-hidden" style="${tutupan.has(k.name)?'height:0':''}"><ul class="pb-3">${k.posts.map(p=>`
+      <li class="flex items-center gap-3 py-2 pl-7" data-c="${esc(p.id)}">
+        <input type="checkbox" class="cek w-4 h-4 accent-neutral-100" aria-label="Pilih ${esc(p.title)}">
+        <span class="w-20 shrink-0 text-xs font-medium text-neutral-400 tabular-nums">${esc(p.date||'')}</span>
+        <button class="nama mr-auto min-w-0 truncate text-left transition-colors hover:underline">${esc(p.title)}</button>
+        <button class="sw pos" role="switch" aria-label="Status ${esc(p.title)}"></button>
+      </li>`).join('')}</ul></div>
+  </section>`).join('');
+  $$('#daftar section').forEach(s=>gsap.set(s.querySelector('.chev'),{rotation:tutupan.has(data.categories[s.dataset.i].name)?-90:0}));
+  perbarui();
+}
+function buka(sec,ya){
+  const n=data.categories[sec.dataset.i].name;
+  ya?tutupan.delete(n):tutupan.add(n);
+  sec.querySelector('.judul').setAttribute('aria-expanded',ya);
+  gsap.to(sec.querySelector('.isi'),{height:ya?'auto':0,duration:.45*D,ease:'power3.inOut',overwrite:true});
+  gsap.to(sec.querySelector('.chev'),{rotation:ya?0:-90,duration:.35*D});
+}
+function perbarui(){
+  const q=$('#cari').value.trim().toLowerCase();
+  let tampil=0;
+  $$('#daftar section').forEach(sec=>{
+    const k=data.categories[sec.dataset.i];
+    let ada=0;
+    sec.querySelectorAll('li').forEach(li=>{
+      const p=k.posts.find(p=>p.id===li.dataset.c), on=p.status==='on';
+      const ok=(!filter||p.status===filter)&&(!q||(p.title+' '+(p.title_en||'')).toLowerCase().includes(q));
+      li.classList.toggle('hidden',!ok);
+      li.querySelector('.pos').setAttribute('aria-checked',on);
+      li.querySelector('.nama').classList.toggle('text-neutral-600',!on||k.status!=='on');
+      li.querySelector('.cek').checked=pilih.has(p.id);
+      if(ok)ada++;
+    });
+    sec.querySelector('.jml').textContent=`${k.posts.filter(p=>p.status==='on').length}/${k.posts.length}`;
+    sec.querySelector('.kat').setAttribute('aria-checked',k.status==='on');
+    sec.classList.toggle('hidden',!ada);
+    tampil+=ada;
+  });
+  const total=semua().length, on=data.categories.filter(k=>k.status==='on').flatMap(k=>k.posts).filter(p=>p.status==='on').length;
+  gsap.to(hitung,{v:on,duration:.6*D,onUpdate:()=>$('#angka').textContent=Math.round(hitung.v)});
+  gsap.to('#bar',{width:(total?on/total*100:0)+'%',duration:.6*D,ease:'power3.out'});
+  $('#total').textContent=' / '+total;
+  $('#info').textContent=`artikel tayang, ${total-on} tersembunyi. Situs menampilkan 6 terbaru.`;
+  $('#kosong').classList.toggle('hidden',tampil>0);
+  const cek=$$('li:not(.hidden) .cek'), n=cek.filter(c=>c.checked).length;
+  $('#pilihSemua').checked=cek.length>0&&n===cek.length;
+  $('#pilihSemua').indeterminate=n>0&&n<cek.length;
+  $('#labelSemua').textContent=`Pilih semua (${cek.length})`;
+  if(pilih.size)$('#terpilih').textContent=pilih.size+' dipilih';
+  gsap.to('#aksi',{autoAlpha:pilih.size?1:0,y:pilih.size?0:24,duration:.3*D,overwrite:true});
+}
+const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(data))}catch(e){}};
+const ubah=(list,s)=>{list.forEach(x=>x.status=s);simpan();perbarui()};
+function saring(){perbarui();if($('#cari').value||filter)$$('#daftar section:not(.hidden)').forEach(s=>buka(s,true))}
+
+// pastikan bentuk data benar dan tiap artikel punya id serta status
+function rapikan(j){
+  if(!Array.isArray(j.categories))throw 0;
+  j.categories.forEach(k=>{k.status=k.status==='off'?'off':'on';k.posts.forEach(p=>{p.id=String(p.id||crypto.randomUUID());p.status=p.status==='off'?'off':'on';p.title=p.title||''})});
+  return j;
+}
+
+function tampilModal(id,ya){
+  $(id).classList.toggle('hidden',!ya);$(id).classList.toggle('flex',ya);
+  $$('body > div:not(#modal):not(#edit)').forEach(e=>e.inert=ya);
+  document.body.style.overflow=ya?'hidden':'';
+}
+const form=$('#edit form');
+function bukaEdit(p,kat){
+  aktif=p;form.reset();
+  $('#judulEdit').textContent=p?'Edit artikel':'Tambah artikel';
+  $('#hapus').classList.toggle('invisible',!p);
+  $('#kats').innerHTML=data.categories.map(k=>`<option value="${esc(k.name)}">`).join('');
+  const isi=p?{...p,kat}:{date:new Date().toLocaleDateString('sv')};
+  for(const el of form.elements)if(el.name)el.value=isi[el.name]||'';
+  tampilModal('#edit',true);form.elements.kat.focus();
+}
+const buang=id=>data.categories.forEach(k=>k.posts=k.posts.filter(p=>p.id!==id));
+form.onsubmit=e=>{
+  e.preventDefault();
+  const {kat,...v}=Object.fromEntries(new FormData(form));
+  const p={id:aktif?aktif.id:crypto.randomUUID(),status:aktif?aktif.status:'on',...v};
+  if(aktif)buang(aktif.id);
+  let k=data.categories.find(k=>k.name===kat.trim());
+  if(!k)data.categories.push(k={name:kat.trim(),status:'on',posts:[]});
+  k.posts.unshift(p);
+  data.categories=data.categories.filter(k=>k.posts.length);
+  simpan();tampilModal('#edit',false);bangun();
+};
+// klik dua kali untuk hapus, tanpa dialog browser
+$('#hapus').onclick=e=>{
+  const b=e.target;
+  if(b.textContent==='Hapus'){b.textContent='Klik lagi untuk hapus';setTimeout(()=>b.textContent='Hapus',2500);return}
+  buang(aktif.id);pilih.delete(aktif.id);data.categories=data.categories.filter(k=>k.posts.length);
+  simpan();tampilModal('#edit',false);bangun();
+};
+$('#tambah').onclick=()=>data&&bukaEdit(null);
+$('#tutupEdit').onclick=()=>tampilModal('#edit',false);
+
+$('#daftar').onclick=e=>{
+  const t=e.target.closest('button');if(!t)return;
+  const sec=t.closest('section'), k=data.categories[sec.dataset.i];
+  if(t.matches('.judul'))return buka(sec,t.getAttribute('aria-expanded')!=='true');
+  if(t.matches('.kat'))return ubah([k],k.status==='on'?'off':'on');
+  const p=k.posts.find(p=>p.id===t.closest('li').dataset.c);
+  t.matches('.pos')?ubah([p],p.status==='on'?'off':'on'):bukaEdit(p,k.name);
+};
+$('#daftar').onchange=e=>{const c=e.target.closest('li').dataset.c;e.target.checked?pilih.add(c):pilih.delete(c);perbarui()};
+$('#pilihSemua').onchange=e=>{if(!data)return;$$('li:not(.hidden)').forEach(li=>e.target.checked?pilih.add(li.dataset.c):pilih.delete(li.dataset.c));perbarui()};
+$('#cari').oninput=()=>data&&saring();
+$$('.seg:not(.fmt)').forEach(b=>b.onclick=()=>{filter=b.dataset.f;$$('.seg:not(.fmt)').forEach(x=>x.setAttribute('aria-pressed',x===b));if(data)saring()});
+$$('[data-set]').forEach(b=>b.onclick=()=>ubah(semua().filter(p=>pilih.has(p.id)),b.dataset.set));
+$('#batal').onclick=()=>{pilih.clear();perbarui()};
+
+const KET={full:'Semua data, untuk diunggah sebagai tips.json',ringkas:'ID dan status tiap artikel',on:'Hanya artikel yang tayang',off:'Hanya artikel yang off'};
+const namaFile=()=>format==='full'?'tips.json':`tips-${format}.json`;
+function isiEkspor(){
+  if(format==='full')return data;
+  if(format==='ringkas')return semua().map(({id,status})=>({id,status}));
+  const d=salinan();
+  d.categories.forEach(k=>k.posts=k.posts.filter(p=>format==='on'?k.status==='on'&&p.status==='on':k.status==='off'||p.status==='off'));
+  d.categories=d.categories.filter(k=>k.posts.length);
+  return d;
+}
+const hasil=()=>JSON.stringify(isiEkspor(),null,2);
+// pewarnaan hanya untuk pratinjau, isi file dan salinan tetap JSON polos
+const warnai=t=>t.replace(/("(?:\\.|[^"\\])*")(\s*:)?/g,(m,teks,titik)=>titik?`<span class="text-neutral-100 font-semibold">${esc(teks)}</span>${titik}`:`<span class="${teks==='"on"'?'text-emerald-400':teks==='"off"'?'text-rose-400':'text-sky-300'}">${esc(teks)}</span>`);
+function tampilkan(){
+  const t=hasil();
+  $('#ket').textContent=KET[format];
+  $('#namaFile').textContent=namaFile();
+  $('#ukuran').textContent=(new Blob([t]).size/1024).toFixed(1)+' KB';
+  $('#pratinjau').innerHTML=warnai(t);$('#pratinjau').scrollTo(0,0);
+}
+$('#buka').onclick=()=>{if(!data)return;tampilModal('#modal',true);tampilkan();gsap.fromTo('#modal',{opacity:0},{opacity:1,duration:.25*D})};
+$('#tutup').onclick=()=>tampilModal('#modal',false);
+$('#modal').onclick=e=>{if(e.target.id==='modal')tampilModal('#modal',false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){tampilModal('#modal',false);tampilModal('#edit',false)}});
+$$('.fmt').forEach(b=>b.onclick=()=>{format=b.dataset.v;$$('.fmt').forEach(x=>x.setAttribute('aria-pressed',x===b));tampilkan()});
+$('#salin').onclick=async e=>{
+  const b=e.target;
+  try{await navigator.clipboard.writeText(hasil());b.textContent='Tersalin'}catch(x){b.textContent='Gagal'}
+  setTimeout(()=>b.textContent='Salin',1500);
+};
+$('#unduh').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([hasil()],{type:'application/json'}));
+  a.download=namaFile();
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+$('#import').onchange=async e=>{
+  const file=e.target.files[0];
+  if(!file)return;
+  try{data=rapikan(JSON.parse(await file.text()));pilih.clear();simpan();bangun()}
+  catch(x){alert('Import gagal. Pakai file export "Lengkap".')}
+  e.target.value='';
+};
+function muat(){
+  return fetch(URL_DATA,{cache:'no-cache'})
+    .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(j=>{data=rapikan(j);bangun()})
+    .catch(err=>$('#info').textContent=`Gagal memuat data (${err.message}). Unggah tips.json atau pakai Import.`);
+}
+// membuang draf di browser dan mengambil ulang dari server
+$('#ulang').onclick=()=>{try{localStorage.removeItem(KUNCI)}catch(e){}pilih.clear();muat()};
+try{data=rapikan(JSON.parse(localStorage.getItem(KUNCI)));bangun()}catch(e){muat()}
+</script>
+</body>
+</html>
