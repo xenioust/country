@@ -7,7 +7,7 @@
       "countries": [
         {
           "name": "Algeria",
-          "status": "on",
+          "status": "off",
           "code": "DZ",
           "capital": "Algiers",
           "population": 43851044,
@@ -15,7 +15,7 @@
         },
         {
           "name": "Angola",
-          "status": "on",
+          "status": "off",
           "code": "AO",
           "capital": "Luanda",
           "population": 32866272,
@@ -23,7 +23,7 @@
         },
         {
           "name": "Benin",
-          "status": "on",
+          "status": "off",
           "code": "BJ",
           "capital": "Porto-Novo",
           "population": 12123200,
