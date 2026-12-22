@@ -1,0 +1,1606 @@
+{
+  "continents": [
+    {
+      "name": "Africa",
+      "status": "on",
+      "total_countries": 54,
+      "countries": [
+        {
+          "name": "Algeria",
+          "status": "on",
+          "code": "DZ",
+          "capital": "Algiers",
+          "population": 43851044,
+          "currency": "DZD"
+        },
+        {
+          "name": "Angola",
+          "status": "on",
+          "code": "AO",
+          "capital": "Luanda",
+          "population": 32866272,
+          "currency": "AOA"
+        },
+        {
+          "name": "Benin",
+          "status": "on",
+          "code": "BJ",
+          "capital": "Porto-Novo",
+          "population": 12123200,
+          "currency": "XOF"
+        },
+        {
+          "name": "Botswana",
+          "status": "on",
+          "code": "BW",
+          "capital": "Gaborone",
+          "population": 2351627,
+          "currency": "BWP"
+        },
+        {
+          "name": "Burkina Faso",
+          "status": "on",
+          "code": "BF",
+          "capital": "Ouagadougou",
+          "population": 20903273,
+          "currency": "XOF"
+        },
+        {
+          "name": "Burundi",
+          "status": "on",
+          "code": "BI",
+          "capital": "Gitega",
+          "population": 11890784,
+          "currency": "BIF"
+        },
+        {
+          "name": "Cabo Verde",
+          "status": "on",
+          "code": "CV",
+          "capital": "Praia",
+          "population": 555987,
+          "currency": "CVE"
+        },
+        {
+          "name": "Cameroon",
+          "status": "on",
+          "code": "CM",
+          "capital": "Yaoundé",
+          "population": 26545863,
+          "currency": "XAF"
+        },
+        {
+          "name": "Central African Republic",
+          "status": "on",
+          "code": "CF",
+          "capital": "Bangui",
+          "population": 4829767,
+          "currency": "XAF"
+        },
+        {
+          "name": "Chad",
+          "status": "on",
+          "code": "TD",
+          "capital": "N'Djamena",
+          "population": 16425864,
+          "currency": "XAF"
+        },
+        {
+          "name": "Comoros",
+          "status": "on",
+          "code": "KM",
+          "capital": "Moroni",
+          "population": 869601,
+          "currency": "KMF"
+        },
+        {
+          "name": "Côte d'Ivoire",
+          "status": "on",
+          "code": "CI",
+          "capital": "Yamoussoukro",
+          "population": 26378274,
+          "currency": "XOF"
+        },
+        {
+          "name": "DR Congo",
+          "status": "on",
+          "code": "CD",
+          "capital": "Kinshasa",
+          "population": 89561403,
+          "currency": "CDF"
+        },
+        {
+          "name": "Djibouti",
+          "status": "on",
+          "code": "DJ",
+          "capital": "Djibouti",
+          "population": 988000,
+          "currency": "DJF"
+        },
+        {
+          "name": "Egypt",
+          "status": "on",
+          "code": "EG",
+          "capital": "Cairo",
+          "population": 102334404,
+          "currency": "EGP"
+        },
+        {
+          "name": "Equatorial Guinea",
+          "status": "on",
+          "code": "GQ",
+          "capital": "Ciudad de la Paz",
+          "population": 1402985,
+          "currency": "XAF"
+        },
+        {
+          "name": "Eritrea",
+          "status": "on",
+          "code": "ER",
+          "capital": "Asmara",
+          "population": 3546421,
+          "currency": "ERN"
+        },
+        {
+          "name": "Eswatini",
+          "status": "on",
+          "code": "SZ",
+          "capital": "Mbabane",
+          "population": 1160164,
+          "currency": "SZL"
+        },
+        {
+          "name": "Ethiopia",
+          "status": "on",
+          "code": "ET",
+          "capital": "Addis Ababa",
+          "population": 114963588,
+          "currency": "ETB"
+        },
+        {
+          "name": "Gabon",
+          "status": "on",
+          "code": "GA",
+          "capital": "Libreville",
+          "population": 2225734,
+          "currency": "XAF"
+        },
+        {
+          "name": "Gambia",
+          "status": "on",
+          "code": "GM",
+          "capital": "Banjul",
+          "population": 2416668,
+          "currency": "GMD"
+        },
+        {
+          "name": "Ghana",
+          "status": "on",
+          "code": "GH",
+          "capital": "Accra",
+          "population": 31072940,
+          "currency": "GHS"
+        },
+        {
+          "name": "Guinea",
+          "status": "on",
+          "code": "GN",
+          "capital": "Conakry",
+          "population": 13132795,
+          "currency": "GNF"
+        },
+        {
+          "name": "Guinea-Bissau",
+          "status": "on",
+          "code": "GW",
+          "capital": "Bissau",
+          "population": 1968001,
+          "currency": "XOF"
+        },
+        {
+          "name": "Kenya",
+          "status": "on",
+          "code": "KE",
+          "capital": "Nairobi",
+          "population": 53771296,
+          "currency": "KES"
+        },
+        {
+          "name": "Lesotho",
+          "status": "on",
+          "code": "LS",
+          "capital": "Maseru",
+          "population": 2142249,
+          "currency": "LSL"
+        },
+        {
+          "name": "Liberia",
+          "status": "on",
+          "code": "LR",
+          "capital": "Monrovia",
+          "population": 5057681,
+          "currency": "LRD"
+        },
+        {
+          "name": "Libya",
+          "status": "on",
+          "code": "LY",
+          "capital": "Tripoli",
+          "population": 6871292,
+          "currency": "LYD"
+        },
+        {
+          "name": "Madagascar",
+          "status": "on",
+          "code": "MG",
+          "capital": "Antananarivo",
+          "population": 27691018,
+          "currency": "MGA"
+        },
+        {
+          "name": "Malawi",
+          "status": "on",
+          "code": "MW",
+          "capital": "Lilongwe",
+          "population": 19129952,
+          "currency": "MWK"
+        },
+        {
+          "name": "Mali",
+          "status": "on",
+          "code": "ML",
+          "capital": "Bamako",
+          "population": 20250833,
+          "currency": "XOF"
+        },
+        {
+          "name": "Mauritania",
+          "status": "on",
+          "code": "MR",
+          "capital": "Nouakchott",
+          "population": 4649658,
+          "currency": "MRU"
+        },
+        {
+          "name": "Mauritius",
+          "status": "on",
+          "code": "MU",
+          "capital": "Port Louis",
+          "population": 1271768,
+          "currency": "MUR"
+        },
+        {
+          "name": "Morocco",
+          "status": "on",
+          "code": "MA",
+          "capital": "Rabat",
+          "population": 36910560,
+          "currency": "MAD"
+        },
+        {
+          "name": "Mozambique",
+          "status": "on",
+          "code": "MZ",
+          "capital": "Maputo",
+          "population": 31255435,
+          "currency": "MZN"
+        },
+        {
+          "name": "Namibia",
+          "status": "on",
+          "code": "NA",
+          "capital": "Windhoek",
+          "population": 2540905,
+          "currency": "NAD"
+        },
+        {
+          "name": "Niger",
+          "status": "on",
+          "code": "NE",
+          "capital": "Niamey",
+          "population": 24206644,
+          "currency": "XOF"
+        },
+        {
+          "name": "Nigeria",
+          "status": "on",
+          "code": "NG",
+          "capital": "Abuja",
+          "population": 206139589,
+          "currency": "NGN"
+        },
+        {
+          "name": "Republic of the Congo",
+          "status": "on",
+          "code": "CG",
+          "capital": "Brazzaville",
+          "population": 5518087,
+          "currency": "XAF"
+        },
+        {
+          "name": "Rwanda",
+          "status": "on",
+          "code": "RW",
+          "capital": "Kigali",
+          "population": 12952218,
+          "currency": "RWF"
+        },
+        {
+          "name": "Sao Tome and Principe",
+          "status": "on",
+          "code": "ST",
+          "capital": "São Tomé",
+          "population": 219159,
+          "currency": "STN"
+        },
+        {
+          "name": "Senegal",
+          "status": "on",
+          "code": "SN",
+          "capital": "Dakar",
+          "population": 16743927,
+          "currency": "XOF"
+        },
+        {
+          "name": "Seychelles",
+          "status": "on",
+          "code": "SC",
+          "capital": "Victoria",
+          "population": 98347,
+          "currency": "SCR"
+        },
+        {
+          "name": "Sierra Leone",
+          "status": "on",
+          "code": "SL",
+          "capital": "Freetown",
+          "population": 7976983,
+          "currency": "SLE"
+        },
+        {
+          "name": "Somalia",
+          "status": "on",
+          "code": "SO",
+          "capital": "Mogadishu",
+          "population": 15893222,
+          "currency": "SOS"
+        },
+        {
+          "name": "South Africa",
+          "status": "on",
+          "code": "ZA",
+          "capital": "Pretoria",
+          "population": 59308690,
+          "currency": "ZAR"
+        },
+        {
+          "name": "South Sudan",
+          "status": "on",
+          "code": "SS",
+          "capital": "Juba",
+          "population": 11193725,
+          "currency": "SSP"
+        },
+        {
+          "name": "Sudan",
+          "status": "on",
+          "code": "SD",
+          "capital": "Khartoum",
+          "population": 43849260,
+          "currency": "SDG"
+        },
+        {
+          "name": "Tanzania",
+          "status": "on",
+          "code": "TZ",
+          "capital": "Dodoma",
+          "population": 59734218,
+          "currency": "TZS"
+        },
+        {
+          "name": "Togo",
+          "status": "on",
+          "code": "TG",
+          "capital": "Lomé",
+          "population": 8278724,
+          "currency": "XOF"
+        },
+        {
+          "name": "Tunisia",
+          "status": "on",
+          "code": "TN",
+          "capital": "Tunis",
+          "population": 11818619,
+          "currency": "TND"
+        },
+        {
+          "name": "Uganda",
+          "status": "on",
+          "code": "UG",
+          "capital": "Kampala",
+          "population": 45741007,
+          "currency": "UGX"
+        },
+        {
+          "name": "Zambia",
+          "status": "on",
+          "code": "ZM",
+          "capital": "Lusaka",
+          "population": 18383955,
+          "currency": "ZMW"
+        },
+        {
+          "name": "Zimbabwe",
+          "status": "on",
+          "code": "ZW",
+          "capital": "Harare",
+          "population": 14862924,
+          "currency": "ZWG"
+        }
+      ]
+    },
+    {
+      "name": "Asia",
+      "status": "on",
+      "total_countries": 47,
+      "countries": [
+        {
+          "name": "Afghanistan",
+          "status": "on",
+          "code": "AF",
+          "capital": "Kabul",
+          "population": 38928346,
+          "currency": "AFN"
+        },
+        {
+          "name": "Armenia",
+          "status": "on",
+          "code": "AM",
+          "capital": "Yerevan",
+          "population": 2963243,
+          "currency": "AMD"
+        },
+        {
+          "name": "Azerbaijan",
+          "status": "on",
+          "code": "AZ",
+          "capital": "Baku",
+          "population": 10139177,
+          "currency": "AZN"
+        },
+        {
+          "name": "Bahrain",
+          "status": "on",
+          "code": "BH",
+          "capital": "Manama",
+          "population": 1701575,
+          "currency": "BHD"
+        },
+        {
+          "name": "Bangladesh",
+          "status": "on",
+          "code": "BD",
+          "capital": "Dhaka",
+          "population": 164689383,
+          "currency": "BDT"
+        },
+        {
+          "name": "Bhutan",
+          "status": "on",
+          "code": "BT",
+          "capital": "Thimphu",
+          "population": 771608,
+          "currency": "BTN"
+        },
+        {
+          "name": "Brunei",
+          "status": "on",
+          "code": "BN",
+          "capital": "Bandar Seri Begawan",
+          "population": 437479,
+          "currency": "BND"
+        },
+        {
+          "name": "Cambodia",
+          "status": "on",
+          "code": "KH",
+          "capital": "Phnom Penh",
+          "population": 16718965,
+          "currency": "KHR"
+        },
+        {
+          "name": "China",
+          "status": "on",
+          "code": "CN",
+          "capital": "Beijing",
+          "population": 1439323776,
+          "currency": "CNY"
+        },
+        {
+          "name": "Georgia",
+          "status": "on",
+          "code": "GE",
+          "capital": "Tbilisi",
+          "population": 3989167,
+          "currency": "GEL"
+        },
+        {
+          "name": "India",
+          "status": "on",
+          "code": "IN",
+          "capital": "New Delhi",
+          "population": 1380004385,
+          "currency": "INR"
+        },
+        {
+          "name": "Indonesia",
+          "status": "on",
+          "code": "ID",
+          "capital": "Jakarta",
+          "population": 273523615,
+          "currency": "IDR"
+        },
+        {
+          "name": "Iran",
+          "status": "on",
+          "code": "IR",
+          "capital": "Tehran",
+          "population": 83992949,
+          "currency": "IRR"
+        },
+        {
+          "name": "Iraq",
+          "status": "on",
+          "code": "IQ",
+          "capital": "Baghdad",
+          "population": 40222493,
+          "currency": "IQD"
+        },
+        {
+          "name": "Israel",
+          "status": "on",
+          "code": "IL",
+          "capital": "Jerusalem",
+          "population": 8655535,
+          "currency": "ILS"
+        },
+        {
+          "name": "Japan",
+          "status": "on",
+          "code": "JP",
+          "capital": "Tokyo",
+          "population": 126476461,
+          "currency": "JPY"
+        },
+        {
+          "name": "Jordan",
+          "status": "on",
+          "code": "JO",
+          "capital": "Amman",
+          "population": 10203134,
+          "currency": "JOD"
+        },
+        {
+          "name": "Kazakhstan",
+          "status": "on",
+          "code": "KZ",
+          "capital": "Astana",
+          "population": 18776707,
+          "currency": "KZT"
+        },
+        {
+          "name": "Kuwait",
+          "status": "on",
+          "code": "KW",
+          "capital": "Kuwait City",
+          "population": 4270571,
+          "currency": "KWD"
+        },
+        {
+          "name": "Kyrgyzstan",
+          "status": "on",
+          "code": "KG",
+          "capital": "Bishkek",
+          "population": 6524195,
+          "currency": "KGS"
+        },
+        {
+          "name": "Laos",
+          "status": "on",
+          "code": "LA",
+          "capital": "Vientiane",
+          "population": 7275560,
+          "currency": "LAK"
+        },
+        {
+          "name": "Lebanon",
+          "status": "on",
+          "code": "LB",
+          "capital": "Beirut",
+          "population": 6825445,
+          "currency": "LBP"
+        },
+        {
+          "name": "Malaysia",
+          "status": "on",
+          "code": "MY",
+          "capital": "Kuala Lumpur",
+          "population": 32365999,
+          "currency": "MYR"
+        },
+        {
+          "name": "Maldives",
+          "status": "on",
+          "code": "MV",
+          "capital": "Malé",
+          "population": 540544,
+          "currency": "MVR"
+        },
+        {
+          "name": "Mongolia",
+          "status": "on",
+          "code": "MN",
+          "capital": "Ulaanbaatar",
+          "population": 3278290,
+          "currency": "MNT"
+        },
+        {
+          "name": "Myanmar",
+          "status": "on",
+          "code": "MM",
+          "capital": "Naypyidaw",
+          "population": 54409800,
+          "currency": "MMK"
+        },
+        {
+          "name": "Nepal",
+          "status": "on",
+          "code": "NP",
+          "capital": "Kathmandu",
+          "population": 29136808,
+          "currency": "NPR"
+        },
+        {
+          "name": "North Korea",
+          "status": "on",
+          "code": "KP",
+          "capital": "Pyongyang",
+          "population": 25778816,
+          "currency": "KPW"
+        },
+        {
+          "name": "Oman",
+          "status": "on",
+          "code": "OM",
+          "capital": "Muscat",
+          "population": 5106626,
+          "currency": "OMR"
+        },
+        {
+          "name": "Pakistan",
+          "status": "on",
+          "code": "PK",
+          "capital": "Islamabad",
+          "population": 220892340,
+          "currency": "PKR"
+        },
+        {
+          "name": "Palestine",
+          "status": "on",
+          "code": "PS",
+          "capital": "East Jerusalem (claimed)",
+          "population": 5101414,
+          "currency": "ILS"
+        },
+        {
+          "name": "Philippines",
+          "status": "on",
+          "code": "PH",
+          "capital": "Manila",
+          "population": 109581078,
+          "currency": "PHP"
+        },
+        {
+          "name": "Qatar",
+          "status": "on",
+          "code": "QA",
+          "capital": "Doha",
+          "population": 2881053,
+          "currency": "QAR"
+        },
+        {
+          "name": "Saudi Arabia",
+          "status": "on",
+          "code": "SA",
+          "capital": "Riyadh",
+          "population": 34813871,
+          "currency": "SAR"
+        },
+        {
+          "name": "Singapore",
+          "status": "on",
+          "code": "SG",
+          "capital": "Singapore",
+          "population": 5850342,
+          "currency": "SGD"
+        },
+        {
+          "name": "South Korea",
+          "status": "on",
+          "code": "KR",
+          "capital": "Seoul",
+          "population": 51269185,
+          "currency": "KRW"
+        },
+        {
+          "name": "Sri Lanka",
+          "status": "on",
+          "code": "LK",
+          "capital": "Sri Jayawardenepura Kotte",
+          "population": 21413249,
+          "currency": "LKR"
+        },
+        {
+          "name": "Syria",
+          "status": "on",
+          "code": "SY",
+          "capital": "Damascus",
+          "population": 17500658,
+          "currency": "SYP"
+        },
+        {
+          "name": "Tajikistan",
+          "status": "on",
+          "code": "TJ",
+          "capital": "Dushanbe",
+          "population": 9537645,
+          "currency": "TJS"
+        },
+        {
+          "name": "Thailand",
+          "status": "on",
+          "code": "TH",
+          "capital": "Bangkok",
+          "population": 69799978,
+          "currency": "THB"
+        },
+        {
+          "name": "Timor-Leste",
+          "status": "on",
+          "code": "TL",
+          "capital": "Dili",
+          "population": 1318445,
+          "currency": "USD"
+        },
+        {
+          "name": "Turkey",
+          "status": "on",
+          "code": "TR",
+          "capital": "Ankara",
+          "population": 84339067,
+          "currency": "TRY"
+        },
+        {
+          "name": "Turkmenistan",
+          "status": "on",
+          "code": "TM",
+          "capital": "Ashgabat",
+          "population": 6031200,
+          "currency": "TMT"
+        },
+        {
+          "name": "United Arab Emirates",
+          "status": "on",
+          "code": "AE",
+          "capital": "Abu Dhabi",
+          "population": 9890402,
+          "currency": "AED"
+        },
+        {
+          "name": "Uzbekistan",
+          "status": "on",
+          "code": "UZ",
+          "capital": "Tashkent",
+          "population": 33469203,
+          "currency": "UZS"
+        },
+        {
+          "name": "Vietnam",
+          "status": "on",
+          "code": "VN",
+          "capital": "Hanoi",
+          "population": 97338579,
+          "currency": "VND"
+        },
+        {
+          "name": "Yemen",
+          "status": "on",
+          "code": "YE",
+          "capital": "Sana'a",
+          "population": 29825964,
+          "currency": "YER"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "status": "on",
+      "total_countries": 45,
+      "countries": [
+        {
+          "name": "Albania",
+          "status": "on",
+          "code": "AL",
+          "capital": "Tirana",
+          "population": 2877797,
+          "currency": "ALL"
+        },
+        {
+          "name": "Andorra",
+          "status": "on",
+          "code": "AD",
+          "capital": "Andorra la Vella",
+          "population": 77265,
+          "currency": "EUR"
+        },
+        {
+          "name": "Austria",
+          "status": "on",
+          "code": "AT",
+          "capital": "Vienna",
+          "population": 9006398,
+          "currency": "EUR"
+        },
+        {
+          "name": "Belarus",
+          "status": "on",
+          "code": "BY",
+          "capital": "Minsk",
+          "population": 9449323,
+          "currency": "BYN"
+        },
+        {
+          "name": "Belgium",
+          "status": "on",
+          "code": "BE",
+          "capital": "Brussels",
+          "population": 11589623,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "status": "on",
+          "code": "BA",
+          "capital": "Sarajevo",
+          "population": 3280819,
+          "currency": "BAM"
+        },
+        {
+          "name": "Bulgaria",
+          "status": "on",
+          "code": "BG",
+          "capital": "Sofia",
+          "population": 6948445,
+          "currency": "EUR"
+        },
+        {
+          "name": "Croatia",
+          "status": "on",
+          "code": "HR",
+          "capital": "Zagreb",
+          "population": 4105267,
+          "currency": "EUR"
+        },
+        {
+          "name": "Cyprus",
+          "status": "on",
+          "code": "CY",
+          "capital": "Nicosia",
+          "population": 1207359,
+          "currency": "EUR"
+        },
+        {
+          "name": "Czech Republic",
+          "status": "on",
+          "code": "CZ",
+          "capital": "Prague",
+          "population": 10708981,
+          "currency": "CZK"
+        },
+        {
+          "name": "Denmark",
+          "status": "on",
+          "code": "DK",
+          "capital": "Copenhagen",
+          "population": 5792202,
+          "currency": "DKK"
+        },
+        {
+          "name": "Estonia",
+          "status": "on",
+          "code": "EE",
+          "capital": "Tallinn",
+          "population": 1326535,
+          "currency": "EUR"
+        },
+        {
+          "name": "Finland",
+          "status": "on",
+          "code": "FI",
+          "capital": "Helsinki",
+          "population": 5540720,
+          "currency": "EUR"
+        },
+        {
+          "name": "France",
+          "status": "on",
+          "code": "FR",
+          "capital": "Paris",
+          "population": 65273511,
+          "currency": "EUR"
+        },
+        {
+          "name": "Germany",
+          "status": "on",
+          "code": "DE",
+          "capital": "Berlin",
+          "population": 83783942,
+          "currency": "EUR"
+        },
+        {
+          "name": "Greece",
+          "status": "on",
+          "code": "GR",
+          "capital": "Athens",
+          "population": 10423054,
+          "currency": "EUR"
+        },
+        {
+          "name": "Hungary",
+          "status": "on",
+          "code": "HU",
+          "capital": "Budapest",
+          "population": 9660351,
+          "currency": "HUF"
+        },
+        {
+          "name": "Iceland",
+          "status": "on",
+          "code": "IS",
+          "capital": "Reykjavík",
+          "population": 341243,
+          "currency": "ISK"
+        },
+        {
+          "name": "Ireland",
+          "status": "on",
+          "code": "IE",
+          "capital": "Dublin",
+          "population": 4937786,
+          "currency": "EUR"
+        },
+        {
+          "name": "Italy",
+          "status": "on",
+          "code": "IT",
+          "capital": "Rome",
+          "population": 60461826,
+          "currency": "EUR"
+        },
+        {
+          "name": "Latvia",
+          "status": "on",
+          "code": "LV",
+          "capital": "Riga",
+          "population": 1886198,
+          "currency": "EUR"
+        },
+        {
+          "name": "Liechtenstein",
+          "status": "on",
+          "code": "LI",
+          "capital": "Vaduz",
+          "population": 38128,
+          "currency": "CHF"
+        },
+        {
+          "name": "Lithuania",
+          "status": "on",
+          "code": "LT",
+          "capital": "Vilnius",
+          "population": 2722289,
+          "currency": "EUR"
+        },
+        {
+          "name": "Luxembourg",
+          "status": "on",
+          "code": "LU",
+          "capital": "Luxembourg",
+          "population": 625978,
+          "currency": "EUR"
+        },
+        {
+          "name": "Malta",
+          "status": "on",
+          "code": "MT",
+          "capital": "Valletta",
+          "population": 441543,
+          "currency": "EUR"
+        },
+        {
+          "name": "Moldova",
+          "status": "on",
+          "code": "MD",
+          "capital": "Chișinău",
+          "population": 4033963,
+          "currency": "MDL"
+        },
+        {
+          "name": "Monaco",
+          "status": "on",
+          "code": "MC",
+          "capital": "Monaco",
+          "population": 39242,
+          "currency": "EUR"
+        },
+        {
+          "name": "Montenegro",
+          "status": "on",
+          "code": "ME",
+          "capital": "Podgorica",
+          "population": 628066,
+          "currency": "EUR"
+        },
+        {
+          "name": "Netherlands",
+          "status": "on",
+          "code": "NL",
+          "capital": "Amsterdam",
+          "population": 17134872,
+          "currency": "EUR"
+        },
+        {
+          "name": "North Macedonia",
+          "status": "on",
+          "code": "MK",
+          "capital": "Skopje",
+          "population": 2083374,
+          "currency": "MKD"
+        },
+        {
+          "name": "Norway",
+          "status": "on",
+          "code": "NO",
+          "capital": "Oslo",
+          "population": 5421241,
+          "currency": "NOK"
+        },
+        {
+          "name": "Poland",
+          "status": "on",
+          "code": "PL",
+          "capital": "Warsaw",
+          "population": 37846611,
+          "currency": "PLN"
+        },
+        {
+          "name": "Portugal",
+          "status": "on",
+          "code": "PT",
+          "capital": "Lisbon",
+          "population": 10196709,
+          "currency": "EUR"
+        },
+        {
+          "name": "Romania",
+          "status": "on",
+          "code": "RO",
+          "capital": "Bucharest",
+          "population": 19237691,
+          "currency": "RON"
+        },
+        {
+          "name": "Russia",
+          "status": "on",
+          "code": "RU",
+          "capital": "Moscow",
+          "population": 145934462,
+          "currency": "RUB"
+        },
+        {
+          "name": "San Marino",
+          "status": "on",
+          "code": "SM",
+          "capital": "San Marino",
+          "population": 33931,
+          "currency": "EUR"
+        },
+        {
+          "name": "Serbia",
+          "status": "on",
+          "code": "RS",
+          "capital": "Belgrade",
+          "population": 8737371,
+          "currency": "RSD"
+        },
+        {
+          "name": "Slovakia",
+          "status": "on",
+          "code": "SK",
+          "capital": "Bratislava",
+          "population": 5459642,
+          "currency": "EUR"
+        },
+        {
+          "name": "Slovenia",
+          "status": "on",
+          "code": "SI",
+          "capital": "Ljubljana",
+          "population": 2078938,
+          "currency": "EUR"
+        },
+        {
+          "name": "Spain",
+          "status": "on",
+          "code": "ES",
+          "capital": "Madrid",
+          "population": 46754778,
+          "currency": "EUR"
+        },
+        {
+          "name": "Sweden",
+          "status": "on",
+          "code": "SE",
+          "capital": "Stockholm",
+          "population": 10099265,
+          "currency": "SEK"
+        },
+        {
+          "name": "Switzerland",
+          "status": "on",
+          "code": "CH",
+          "capital": "Bern",
+          "population": 8654622,
+          "currency": "CHF"
+        },
+        {
+          "name": "Ukraine",
+          "status": "on",
+          "code": "UA",
+          "capital": "Kyiv",
+          "population": 43733762,
+          "currency": "UAH"
+        },
+        {
+          "name": "United Kingdom",
+          "status": "on",
+          "code": "GB",
+          "capital": "London",
+          "population": 67886011,
+          "currency": "GBP"
+        },
+        {
+          "name": "Vatican City",
+          "status": "on",
+          "code": "VA",
+          "capital": "Vatican City",
+          "population": 801,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "name": "North America",
+      "status": "on",
+      "total_countries": 23,
+      "countries": [
+        {
+          "name": "Antigua and Barbuda",
+          "status": "on",
+          "code": "AG",
+          "capital": "Saint John's",
+          "population": 97929,
+          "currency": "XCD"
+        },
+        {
+          "name": "Bahamas",
+          "status": "on",
+          "code": "BS",
+          "capital": "Nassau",
+          "population": 393244,
+          "currency": "BSD"
+        },
+        {
+          "name": "Barbados",
+          "status": "on",
+          "code": "BB",
+          "capital": "Bridgetown",
+          "population": 287375,
+          "currency": "BBD"
+        },
+        {
+          "name": "Belize",
+          "status": "on",
+          "code": "BZ",
+          "capital": "Belmopan",
+          "population": 397628,
+          "currency": "BZD"
+        },
+        {
+          "name": "Canada",
+          "status": "on",
+          "code": "CA",
+          "capital": "Ottawa",
+          "population": 37742154,
+          "currency": "CAD"
+        },
+        {
+          "name": "Costa Rica",
+          "status": "on",
+          "code": "CR",
+          "capital": "San José",
+          "population": 5094118,
+          "currency": "CRC"
+        },
+        {
+          "name": "Cuba",
+          "status": "on",
+          "code": "CU",
+          "capital": "Havana",
+          "population": 11326616,
+          "currency": "CUP"
+        },
+        {
+          "name": "Dominica",
+          "status": "on",
+          "code": "DM",
+          "capital": "Roseau",
+          "population": 71986,
+          "currency": "XCD"
+        },
+        {
+          "name": "Dominican Republic",
+          "status": "on",
+          "code": "DO",
+          "capital": "Santo Domingo",
+          "population": 10847910,
+          "currency": "DOP"
+        },
+        {
+          "name": "El Salvador",
+          "status": "on",
+          "code": "SV",
+          "capital": "San Salvador",
+          "population": 6486205,
+          "currency": "USD"
+        },
+        {
+          "name": "Grenada",
+          "status": "on",
+          "code": "GD",
+          "capital": "Saint George's",
+          "population": 112523,
+          "currency": "XCD"
+        },
+        {
+          "name": "Guatemala",
+          "status": "on",
+          "code": "GT",
+          "capital": "Guatemala City",
+          "population": 17915568,
+          "currency": "GTQ"
+        },
+        {
+          "name": "Haiti",
+          "status": "on",
+          "code": "HT",
+          "capital": "Port-au-Prince",
+          "population": 11402528,
+          "currency": "HTG"
+        },
+        {
+          "name": "Honduras",
+          "status": "on",
+          "code": "HN",
+          "capital": "Tegucigalpa",
+          "population": 9904607,
+          "currency": "HNL"
+        },
+        {
+          "name": "Jamaica",
+          "status": "on",
+          "code": "JM",
+          "capital": "Kingston",
+          "population": 2961167,
+          "currency": "JMD"
+        },
+        {
+          "name": "Mexico",
+          "status": "on",
+          "code": "MX",
+          "capital": "Mexico City",
+          "population": 128932753,
+          "currency": "MXN"
+        },
+        {
+          "name": "Nicaragua",
+          "status": "on",
+          "code": "NI",
+          "capital": "Managua",
+          "population": 6624554,
+          "currency": "NIO"
+        },
+        {
+          "name": "Panama",
+          "status": "on",
+          "code": "PA",
+          "capital": "Panama City",
+          "population": 4314767,
+          "currency": "PAB"
+        },
+        {
+          "name": "Saint Kitts and Nevis",
+          "status": "on",
+          "code": "KN",
+          "capital": "Basseterre",
+          "population": 53199,
+          "currency": "XCD"
+        },
+        {
+          "name": "Saint Lucia",
+          "status": "on",
+          "code": "LC",
+          "capital": "Castries",
+          "population": 183627,
+          "currency": "XCD"
+        },
+        {
+          "name": "Saint Vincent and the Grenadines",
+          "status": "on",
+          "code": "VC",
+          "capital": "Kingstown",
+          "population": 110940,
+          "currency": "XCD"
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "status": "on",
+          "code": "TT",
+          "capital": "Port of Spain",
+          "population": 1399488,
+          "currency": "TTD"
+        },
+        {
+          "name": "United States",
+          "status": "on",
+          "code": "US",
+          "capital": "Washington, D.C.",
+          "population": 331002651,
+          "currency": "USD"
+        }
+      ]
+    },
+    {
+      "name": "South America",
+      "status": "on",
+      "total_countries": 12,
+      "countries": [
+        {
+          "name": "Argentina",
+          "status": "on",
+          "code": "AR",
+          "capital": "Buenos Aires",
+          "population": 45195774,
+          "currency": "ARS"
+        },
+        {
+          "name": "Bolivia",
+          "status": "on",
+          "code": "BO",
+          "capital": "Sucre",
+          "population": 11673021,
+          "currency": "BOB"
+        },
+        {
+          "name": "Brazil",
+          "status": "on",
+          "code": "BR",
+          "capital": "Brasília",
+          "population": 212559417,
+          "currency": "BRL"
+        },
+        {
+          "name": "Chile",
+          "status": "on",
+          "code": "CL",
+          "capital": "Santiago",
+          "population": 19116201,
+          "currency": "CLP"
+        },
+        {
+          "name": "Colombia",
+          "status": "on",
+          "code": "CO",
+          "capital": "Bogotá",
+          "population": 50882891,
+          "currency": "COP"
+        },
+        {
+          "name": "Ecuador",
+          "status": "on",
+          "code": "EC",
+          "capital": "Quito",
+          "population": 17643054,
+          "currency": "USD"
+        },
+        {
+          "name": "Guyana",
+          "status": "on",
+          "code": "GY",
+          "capital": "Georgetown",
+          "population": 786552,
+          "currency": "GYD"
+        },
+        {
+          "name": "Paraguay",
+          "status": "on",
+          "code": "PY",
+          "capital": "Asunción",
+          "population": 7132538,
+          "currency": "PYG"
+        },
+        {
+          "name": "Peru",
+          "status": "on",
+          "code": "PE",
+          "capital": "Lima",
+          "population": 32971854,
+          "currency": "PEN"
+        },
+        {
+          "name": "Suriname",
+          "status": "on",
+          "code": "SR",
+          "capital": "Paramaribo",
+          "population": 586632,
+          "currency": "SRD"
+        },
+        {
+          "name": "Uruguay",
+          "status": "on",
+          "code": "UY",
+          "capital": "Montevideo",
+          "population": 3473730,
+          "currency": "UYU"
+        },
+        {
+          "name": "Venezuela",
+          "status": "on",
+          "code": "VE",
+          "capital": "Caracas",
+          "population": 28435940,
+          "currency": "VES"
+        }
+      ]
+    },
+    {
+      "name": "Oceania",
+      "status": "on",
+      "total_countries": 14,
+      "countries": [
+        {
+          "name": "Australia",
+          "status": "on",
+          "code": "AU",
+          "capital": "Canberra",
+          "population": 25499884,
+          "currency": "AUD"
+        },
+        {
+          "name": "Fiji",
+          "status": "on",
+          "code": "FJ",
+          "capital": "Suva",
+          "population": 896445,
+          "currency": "FJD"
+        },
+        {
+          "name": "Kiribati",
+          "status": "on",
+          "code": "KI",
+          "capital": "South Tarawa",
+          "population": 119449,
+          "currency": "AUD"
+        },
+        {
+          "name": "Marshall Islands",
+          "status": "on",
+          "code": "MH",
+          "capital": "Majuro",
+          "population": 59190,
+          "currency": "USD"
+        },
+        {
+          "name": "Micronesia",
+          "status": "on",
+          "code": "FM",
+          "capital": "Palikir",
+          "population": 115023,
+          "currency": "USD"
+        },
+        {
+          "name": "Nauru",
+          "status": "on",
+          "code": "NR",
+          "capital": "Yaren",
+          "population": 10824,
+          "currency": "AUD"
+        },
+        {
+          "name": "New Zealand",
+          "status": "on",
+          "code": "NZ",
+          "capital": "Wellington",
+          "population": 4822233,
+          "currency": "NZD"
+        },
+        {
+          "name": "Palau",
+          "status": "on",
+          "code": "PW",
+          "capital": "Ngerulmud",
+          "population": 18094,
+          "currency": "USD"
+        },
+        {
+          "name": "Papua New Guinea",
+          "status": "on",
+          "code": "PG",
+          "capital": "Port Moresby",
+          "population": 8947024,
+          "currency": "PGK"
+        },
+        {
+          "name": "Samoa",
+          "status": "on",
+          "code": "WS",
+          "capital": "Apia",
+          "population": 198414,
+          "currency": "WST"
+        },
+        {
+          "name": "Solomon Islands",
+          "status": "on",
+          "code": "SB",
+          "capital": "Honiara",
+          "population": 686884,
+          "currency": "SBD"
+        },
+        {
+          "name": "Tonga",
+          "status": "on",
+          "code": "TO",
+          "capital": "Nuku'alofa",
+          "population": 105695,
+          "currency": "TOP"
+        },
+        {
+          "name": "Tuvalu",
+          "status": "on",
+          "code": "TV",
+          "capital": "Funafuti",
+          "population": 11792,
+          "currency": "AUD"
+        },
+        {
+          "name": "Vanuatu",
+          "status": "on",
+          "code": "VU",
+          "capital": "Port Vila",
+          "population": 307145,
+          "currency": "VUV"
+        }
+      ]
+    }
+  ]
+}
