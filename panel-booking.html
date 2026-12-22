@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id" style="color-scheme:dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempat kami memesan</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style type="text/tailwindcss">
+body{font-family:Figtree,system-ui,sans-serif}
+.btn{@apply text-sm font-medium text-neutral-400 hover:text-white disabled:opacity-25}
+.main{@apply text-sm font-semibold bg-neutral-100 text-neutral-900 rounded-lg px-4 py-2 hover:bg-neutral-300}
+.in{@apply w-full mt-1 rounded-lg bg-neutral-800 px-3 py-2 text-sm text-white}
+</style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 antialiased">
+<div class="max-w-3xl mx-auto px-5 py-10">
+  <header class="flex flex-wrap items-center gap-4">
+    <h1 class="mr-auto text-2xl font-semibold">Tempat kami memesan</h1>
+    <button id="muat" class="btn">Muat ulang</button>
+    <button id="tambah" class="btn">Tambah</button>
+    <label class="btn cursor-pointer">Import<input id="import" type="file" accept=".json" class="sr-only"></label>
+    <button id="salin" class="btn">Salin JSON</button>
+    <button id="unduh" class="main">Unduh booking.json</button>
+  </header>
+  <p id="info" class="text-neutral-500 mt-2 mb-6" aria-live="polite">Memuat data…</p>
+  <ul id="daftar" class="divide-y divide-neutral-800"></ul>
+</div>
+
+<dialog id="dlg" class="w-[min(520px,92vw)] rounded-2xl bg-neutral-900 text-neutral-100 border border-neutral-800 p-5 backdrop:bg-black/70">
+  <form id="form" class="space-y-3 text-xs text-neutral-400">
+    <label class="block">Judul (Indonesia)<input name="title" required class="in"></label>
+    <label class="block">Judul (English)<input name="title_en" class="in"></label>
+    <label class="block">Nama mitra<input name="partner" class="in"></label>
+    <label class="block">Link (afiliasi)<input name="link" type="url" pattern="https?://.+" required class="in"></label>
+    <label class="block">Kode SVG ikon<textarea name="svg" rows="5" spellcheck="false" placeholder="&lt;svg viewBox=&quot;0 0 24 24&quot;&gt;…&lt;/svg&gt;" class="in font-mono"></textarea></label>
+    <div class="flex items-center gap-3">Pratinjau <span id="pratinjau"></span></div>
+    <div class="flex gap-4 pt-2">
+      <button type="button" id="hapus" class="mr-auto text-sm font-semibold text-rose-400">Hapus</button>
+      <button type="button" id="batal" class="btn">Batal</button>
+      <button class="main">Simpan</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+const URL_DATA='https://xenioust.github.io/country/booking.json', KUNCI='draf-booking';
+const $=s=>document.querySelector(s);
+const form=$('#form'), dlg=$('#dlg'), hapus=$('#hapus');
+let data={items:[]}, aktif=-1;
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const hasil=()=>JSON.stringify(data,null,2);
+const simpan=()=>{try{localStorage.setItem(KUNCI,hasil())}catch(e){}};
+
+function ikon(svg){
+  svg=String(svg||'').trim();
+  if(!/^<svg[\s>]/i.test(svg))return '<span class="w-10 h-10 shrink-0 rounded-full bg-neutral-800"></span>';
+  if(!svg.includes('xmlns='))svg=svg.replace(/<svg/i,'<svg xmlns="http://www.w3.org/2000/svg"');
+  return `<span class="w-10 h-10 shrink-0 rounded-full bg-neutral-100 grid place-items-center"><img alt="" width="22" height="22" src="data:image/svg+xml,${encodeURIComponent(svg.replace(/currentColor/g,'#333'))}"></span>`;
+}
+const pratinjau=()=>$('#pratinjau').innerHTML=ikon(form.elements.svg.value);
+function tampil(){
+  const n=data.items.length;
+  $('#info').textContent=`${data.items.filter(x=>x.status==='on').length} dari ${n} tayang. Perubahan baru online setelah booking.json diunggah.`;
+  $('#daftar').innerHTML=data.items.map((x,i)=>`
+    <li class="flex items-center gap-3 py-3" data-i="${i}">
+      <button class="btn" data-a="naik" aria-label="Naikkan" ${i?'':'disabled'}>↑</button>
+      <button class="btn" data-a="turun" aria-label="Turunkan" ${i<n-1?'':'disabled'}>↓</button>
+      ${ikon(x.svg)}
+      <button data-a="edit" class="mr-auto min-w-0 text-left hover:underline ${x.status==='on'?'':'text-neutral-600'}">
+        <b class="block truncate">${esc(x.title)}</b><small class="text-neutral-500">${esc(x.partner)}</small></button>
+      <button data-a="status" class="btn w-10" aria-pressed="${x.status==='on'}">${x.status==='on'?'On':'Off'}</button>
+    </li>`).join('');
+}
+function pakai(j){
+  if(!Array.isArray(j.items))throw new Error('format salah');
+  j.items.forEach(x=>{x.id=x.id||Date.now().toString(36)+Math.random().toString(36).slice(2,6);x.status=x.status==='off'?'off':'on'});
+  data=j;tampil();
+}
+function muat(){
+  return fetch(URL_DATA,{cache:'no-cache'})
+    .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(j=>{pakai(j);try{localStorage.removeItem(KUNCI)}catch(e){}})
+    .catch(e=>$('#info').textContent=`Gagal memuat (${e.message}). Klik Import dan pilih booking.json.`);
+}
+function edit(i){
+  aktif=i;form.reset();
+  const x=data.items[i]||{};
+  for(const f of form.elements)if(f.name&&x[f.name])f.value=x[f.name];
+  hapus.hidden=i<0;hapus.textContent='Hapus';
+  pratinjau();
+  dlg.showModal();
+}
+$('#daftar').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const i=+b.closest('li').dataset.i, a=b.dataset.a, l=data.items;
+  if(a==='edit')return edit(i);
+  if(a==='status')l[i].status=l[i].status==='on'?'off':'on';
+  else{const j=i+(a==='naik'?-1:1);[l[i],l[j]]=[l[j],l[i]]}
+  simpan();tampil();
+};
+form.onsubmit=e=>{
+  e.preventDefault();
+  const v=Object.fromEntries(new FormData(form));
+  if(aktif<0)data.items.push({id:Date.now().toString(36),status:'on',...v});
+  else Object.assign(data.items[aktif],v);
+  dlg.close();simpan();tampil();
+};
+hapus.onclick=()=>{
+  if(hapus.textContent==='Hapus'){hapus.textContent='Klik lagi untuk hapus';return}
+  data.items.splice(aktif,1);dlg.close();simpan();tampil();
+};
+form.elements.svg.oninput=pratinjau;
+$('#tambah').onclick=()=>edit(-1);
+$('#batal').onclick=()=>dlg.close();
+$('#muat').onclick=muat;
+$('#salin').onclick=async e=>{
+  const b=e.target;
+  try{await navigator.clipboard.writeText(hasil());b.textContent='Tersalin'}catch(x){b.textContent='Gagal'}
+  setTimeout(()=>b.textContent='Salin JSON',1500);
+};
+$('#unduh').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([hasil()],{type:'application/json'}));
+  a.download='booking.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+$('#import').onchange=async e=>{
+  try{pakai(JSON.parse(await e.target.files[0].text()));simpan()}
+  catch(x){$('#info').textContent='Import gagal. Pilih file booking.json.'}
+  e.target.value='';
+};
+try{pakai(JSON.parse(localStorage.getItem(KUNCI)))}catch(e){muat()}
+</script>
+</body>
+</html>
