@@ -7,7 +7,7 @@
       "countries": [
         {
           "name": "Algeria",
-          "status": "on",
+          "status": "off",
           "code": "DZ",
           "capital": "Algiers",
           "population": 43851044,
@@ -15,7 +15,7 @@
         },
         {
           "name": "Angola",
-          "status": "on",
+          "status": "off",
           "code": "AO",
           "capital": "Luanda",
           "population": 32866272,
@@ -23,7 +23,7 @@
         },
         {
           "name": "Benin",
-          "status": "on",
+          "status": "off",
           "code": "BJ",
           "capital": "Porto-Novo",
           "population": 12123200,
@@ -31,7 +31,7 @@
         },
         {
           "name": "Botswana",
-          "status": "on",
+          "status": "off",
           "code": "BW",
           "capital": "Gaborone",
           "population": 2351627,
@@ -39,7 +39,7 @@
         },
         {
           "name": "Burkina Faso",
-          "status": "on",
+          "status": "off",
           "code": "BF",
           "capital": "Ouagadougou",
           "population": 20903273,
@@ -47,7 +47,7 @@
         },
         {
           "name": "Burundi",
-          "status": "on",
+          "status": "off",
           "code": "BI",
           "capital": "Gitega",
           "population": 11890784,
@@ -55,7 +55,7 @@
         },
         {
           "name": "Cabo Verde",
-          "status": "on",
+          "status": "off",
           "code": "CV",
           "capital": "Praia",
           "population": 555987,
@@ -63,7 +63,7 @@
         },
         {
           "name": "Cameroon",
-          "status": "on",
+          "status": "off",
           "code": "CM",
           "capital": "Yaoundé",
           "population": 26545863,
@@ -71,7 +71,7 @@
         },
         {
           "name": "Central African Republic",
-          "status": "on",
+          "status": "off",
           "code": "CF",
           "capital": "Bangui",
           "population": 4829767,
@@ -79,7 +79,7 @@
         },
         {
           "name": "Chad",
-          "status": "on",
+          "status": "off",
           "code": "TD",
           "capital": "N'Djamena",
           "population": 16425864,
@@ -87,7 +87,7 @@
         },
         {
           "name": "Comoros",
-          "status": "on",
+          "status": "off",
           "code": "KM",
           "capital": "Moroni",
           "population": 869601,
@@ -95,7 +95,7 @@
         },
         {
           "name": "Côte d'Ivoire",
-          "status": "on",
+          "status": "off",
           "code": "CI",
           "capital": "Yamoussoukro",
           "population": 26378274,
@@ -103,7 +103,7 @@
         },
         {
           "name": "DR Congo",
-          "status": "on",
+          "status": "off",
           "code": "CD",
           "capital": "Kinshasa",
           "population": 89561403,
@@ -111,7 +111,7 @@
         },
         {
           "name": "Djibouti",
-          "status": "on",
+          "status": "off",
           "code": "DJ",
           "capital": "Djibouti",
           "population": 988000,
@@ -119,7 +119,7 @@
         },
         {
           "name": "Egypt",
-          "status": "on",
+          "status": "off",
           "code": "EG",
           "capital": "Cairo",
           "population": 102334404,
@@ -127,7 +127,7 @@
         },
         {
           "name": "Equatorial Guinea",
-          "status": "on",
+          "status": "off",
           "code": "GQ",
           "capital": "Ciudad de la Paz",
           "population": 1402985,
@@ -135,7 +135,7 @@
         },
         {
           "name": "Eritrea",
-          "status": "on",
+          "status": "off",
           "code": "ER",
           "capital": "Asmara",
           "population": 3546421,
@@ -143,7 +143,7 @@
         },
         {
           "name": "Eswatini",
-          "status": "on",
+          "status": "off",
           "code": "SZ",
           "capital": "Mbabane",
           "population": 1160164,
@@ -151,7 +151,7 @@
         },
         {
           "name": "Ethiopia",
-          "status": "on",
+          "status": "off",
           "code": "ET",
           "capital": "Addis Ababa",
           "population": 114963588,
@@ -159,7 +159,7 @@
         },
         {
           "name": "Gabon",
-          "status": "on",
+          "status": "off",
           "code": "GA",
           "capital": "Libreville",
           "population": 2225734,
@@ -167,7 +167,7 @@
         },
         {
           "name": "Gambia",
-          "status": "on",
+          "status": "off",
           "code": "GM",
           "capital": "Banjul",
           "population": 2416668,
@@ -175,7 +175,7 @@
         },
         {
           "name": "Ghana",
-          "status": "on",
+          "status": "off",
           "code": "GH",
           "capital": "Accra",
           "population": 31072940,
@@ -183,7 +183,7 @@
         },
         {
           "name": "Guinea",
-          "status": "on",
+          "status": "off",
           "code": "GN",
           "capital": "Conakry",
           "population": 13132795,
@@ -191,7 +191,7 @@
         },
         {
           "name": "Guinea-Bissau",
-          "status": "on",
+          "status": "off",
           "code": "GW",
           "capital": "Bissau",
           "population": 1968001,
@@ -199,7 +199,7 @@
         },
         {
           "name": "Kenya",
-          "status": "on",
+          "status": "off",
           "code": "KE",
           "capital": "Nairobi",
           "population": 53771296,
@@ -207,7 +207,7 @@
         },
         {
           "name": "Lesotho",
-          "status": "on",
+          "status": "off",
           "code": "LS",
           "capital": "Maseru",
           "population": 2142249,
@@ -215,7 +215,7 @@
         },
         {
           "name": "Liberia",
-          "status": "on",
+          "status": "off",
           "code": "LR",
           "capital": "Monrovia",
           "population": 5057681,
@@ -223,7 +223,7 @@
         },
         {
           "name": "Libya",
-          "status": "on",
+          "status": "off",
           "code": "LY",
           "capital": "Tripoli",
           "population": 6871292,
@@ -231,7 +231,7 @@
         },
         {
           "name": "Madagascar",
-          "status": "on",
+          "status": "off",
           "code": "MG",
           "capital": "Antananarivo",
           "population": 27691018,
@@ -239,7 +239,7 @@
         },
         {
           "name": "Malawi",
-          "status": "on",
+          "status": "off",
           "code": "MW",
           "capital": "Lilongwe",
           "population": 19129952,
@@ -247,7 +247,7 @@
         },
         {
           "name": "Mali",
-          "status": "on",
+          "status": "off",
           "code": "ML",
           "capital": "Bamako",
           "population": 20250833,
@@ -255,7 +255,7 @@
         },
         {
           "name": "Mauritania",
-          "status": "on",
+          "status": "off",
           "code": "MR",
           "capital": "Nouakchott",
           "population": 4649658,
@@ -263,7 +263,7 @@
         },
         {
           "name": "Mauritius",
-          "status": "on",
+          "status": "off",
           "code": "MU",
           "capital": "Port Louis",
           "population": 1271768,
@@ -271,7 +271,7 @@
         },
         {
           "name": "Morocco",
-          "status": "on",
+          "status": "off",
           "code": "MA",
           "capital": "Rabat",
           "population": 36910560,
@@ -279,7 +279,7 @@
         },
         {
           "name": "Mozambique",
-          "status": "on",
+          "status": "off",
           "code": "MZ",
           "capital": "Maputo",
           "population": 31255435,
@@ -287,7 +287,7 @@
         },
         {
           "name": "Namibia",
-          "status": "on",
+          "status": "off",
           "code": "NA",
           "capital": "Windhoek",
           "population": 2540905,
@@ -295,7 +295,7 @@
         },
         {
           "name": "Niger",
-          "status": "on",
+          "status": "off",
           "code": "NE",
           "capital": "Niamey",
           "population": 24206644,
@@ -303,7 +303,7 @@
         },
         {
           "name": "Nigeria",
-          "status": "on",
+          "status": "off",
           "code": "NG",
           "capital": "Abuja",
           "population": 206139589,
@@ -311,7 +311,7 @@
         },
         {
           "name": "Republic of the Congo",
-          "status": "on",
+          "status": "off",
           "code": "CG",
           "capital": "Brazzaville",
           "population": 5518087,
@@ -319,7 +319,7 @@
         },
         {
           "name": "Rwanda",
-          "status": "on",
+          "status": "off",
           "code": "RW",
           "capital": "Kigali",
           "population": 12952218,
@@ -327,7 +327,7 @@
         },
         {
           "name": "Sao Tome and Principe",
-          "status": "on",
+          "status": "off",
           "code": "ST",
           "capital": "São Tomé",
           "population": 219159,
@@ -335,7 +335,7 @@
         },
         {
           "name": "Senegal",
-          "status": "on",
+          "status": "off",
           "code": "SN",
           "capital": "Dakar",
           "population": 16743927,
@@ -343,7 +343,7 @@
         },
         {
           "name": "Seychelles",
-          "status": "on",
+          "status": "off",
           "code": "SC",
           "capital": "Victoria",
           "population": 98347,
@@ -351,7 +351,7 @@
         },
         {
           "name": "Sierra Leone",
-          "status": "on",
+          "status": "off",
           "code": "SL",
           "capital": "Freetown",
           "population": 7976983,
@@ -359,7 +359,7 @@
         },
         {
           "name": "Somalia",
-          "status": "on",
+          "status": "off",
           "code": "SO",
           "capital": "Mogadishu",
           "population": 15893222,
@@ -367,7 +367,7 @@
         },
         {
           "name": "South Africa",
-          "status": "on",
+          "status": "off",
           "code": "ZA",
           "capital": "Pretoria",
           "population": 59308690,
@@ -375,7 +375,7 @@
         },
         {
           "name": "South Sudan",
-          "status": "on",
+          "status": "off",
           "code": "SS",
           "capital": "Juba",
           "population": 11193725,
@@ -383,7 +383,7 @@
         },
         {
           "name": "Sudan",
-          "status": "on",
+          "status": "off",
           "code": "SD",
           "capital": "Khartoum",
           "population": 43849260,
@@ -391,7 +391,7 @@
         },
         {
           "name": "Tanzania",
-          "status": "on",
+          "status": "off",
           "code": "TZ",
           "capital": "Dodoma",
           "population": 59734218,
@@ -399,7 +399,7 @@
         },
         {
           "name": "Togo",
-          "status": "on",
+          "status": "off",
           "code": "TG",
           "capital": "Lomé",
           "population": 8278724,
@@ -407,7 +407,7 @@
         },
         {
           "name": "Tunisia",
-          "status": "on",
+          "status": "off",
           "code": "TN",
           "capital": "Tunis",
           "population": 11818619,
@@ -415,7 +415,7 @@
         },
         {
           "name": "Uganda",
-          "status": "on",
+          "status": "off",
           "code": "UG",
           "capital": "Kampala",
           "population": 45741007,
@@ -423,7 +423,7 @@
         },
         {
           "name": "Zambia",
-          "status": "on",
+          "status": "off",
           "code": "ZM",
           "capital": "Lusaka",
           "population": 18383955,
@@ -431,7 +431,7 @@
         },
         {
           "name": "Zimbabwe",
-          "status": "on",
+          "status": "off",
           "code": "ZW",
           "capital": "Harare",
           "population": 14862924,
@@ -446,7 +446,7 @@
       "countries": [
         {
           "name": "Afghanistan",
-          "status": "on",
+          "status": "off",
           "code": "AF",
           "capital": "Kabul",
           "population": 38928346,
@@ -454,7 +454,7 @@
         },
         {
           "name": "Armenia",
-          "status": "on",
+          "status": "off",
           "code": "AM",
           "capital": "Yerevan",
           "population": 2963243,
@@ -462,7 +462,7 @@
         },
         {
           "name": "Azerbaijan",
-          "status": "on",
+          "status": "off",
           "code": "AZ",
           "capital": "Baku",
           "population": 10139177,
@@ -470,7 +470,7 @@
         },
         {
           "name": "Bahrain",
-          "status": "on",
+          "status": "off",
           "code": "BH",
           "capital": "Manama",
           "population": 1701575,
@@ -478,7 +478,7 @@
         },
         {
           "name": "Bangladesh",
-          "status": "on",
+          "status": "off",
           "code": "BD",
           "capital": "Dhaka",
           "population": 164689383,
@@ -486,7 +486,7 @@
         },
         {
           "name": "Bhutan",
-          "status": "on",
+          "status": "off",
           "code": "BT",
           "capital": "Thimphu",
           "population": 771608,
@@ -494,7 +494,7 @@
         },
         {
           "name": "Brunei",
-          "status": "on",
+          "status": "off",
           "code": "BN",
           "capital": "Bandar Seri Begawan",
           "population": 437479,
@@ -502,7 +502,7 @@
         },
         {
           "name": "Cambodia",
-          "status": "on",
+          "status": "off",
           "code": "KH",
           "capital": "Phnom Penh",
           "population": 16718965,
@@ -518,7 +518,7 @@
         },
         {
           "name": "Georgia",
-          "status": "on",
+          "status": "off",
           "code": "GE",
           "capital": "Tbilisi",
           "population": 3989167,
@@ -526,7 +526,7 @@
         },
         {
           "name": "India",
-          "status": "on",
+          "status": "off",
           "code": "IN",
           "capital": "New Delhi",
           "population": 1380004385,
@@ -534,7 +534,7 @@
         },
         {
           "name": "Indonesia",
-          "status": "on",
+          "status": "off",
           "code": "ID",
           "capital": "Jakarta",
           "population": 273523615,
@@ -542,7 +542,7 @@
         },
         {
           "name": "Iran",
-          "status": "on",
+          "status": "off",
           "code": "IR",
           "capital": "Tehran",
           "population": 83992949,
@@ -550,7 +550,7 @@
         },
         {
           "name": "Iraq",
-          "status": "on",
+          "status": "off",
           "code": "IQ",
           "capital": "Baghdad",
           "population": 40222493,
@@ -558,7 +558,7 @@
         },
         {
           "name": "Israel",
-          "status": "on",
+          "status": "off",
           "code": "IL",
           "capital": "Jerusalem",
           "population": 8655535,
@@ -574,7 +574,7 @@
         },
         {
           "name": "Jordan",
-          "status": "on",
+          "status": "off",
           "code": "JO",
           "capital": "Amman",
           "population": 10203134,
@@ -582,7 +582,7 @@
         },
         {
           "name": "Kazakhstan",
-          "status": "on",
+          "status": "off",
           "code": "KZ",
           "capital": "Astana",
           "population": 18776707,
@@ -590,7 +590,7 @@
         },
         {
           "name": "Kuwait",
-          "status": "on",
+          "status": "off",
           "code": "KW",
           "capital": "Kuwait City",
           "population": 4270571,
@@ -598,7 +598,7 @@
         },
         {
           "name": "Kyrgyzstan",
-          "status": "on",
+          "status": "off",
           "code": "KG",
           "capital": "Bishkek",
           "population": 6524195,
@@ -606,7 +606,7 @@
         },
         {
           "name": "Laos",
-          "status": "on",
+          "status": "off",
           "code": "LA",
           "capital": "Vientiane",
           "population": 7275560,
@@ -614,7 +614,7 @@
         },
         {
           "name": "Lebanon",
-          "status": "on",
+          "status": "off",
           "code": "LB",
           "capital": "Beirut",
           "population": 6825445,
@@ -622,7 +622,7 @@
         },
         {
           "name": "Malaysia",
-          "status": "on",
+          "status": "off",
           "code": "MY",
           "capital": "Kuala Lumpur",
           "population": 32365999,
@@ -630,7 +630,7 @@
         },
         {
           "name": "Maldives",
-          "status": "on",
+          "status": "off",
           "code": "MV",
           "capital": "Malé",
           "population": 540544,
@@ -638,7 +638,7 @@
         },
         {
           "name": "Mongolia",
-          "status": "on",
+          "status": "off",
           "code": "MN",
           "capital": "Ulaanbaatar",
           "population": 3278290,
@@ -646,7 +646,7 @@
         },
         {
           "name": "Myanmar",
-          "status": "on",
+          "status": "off",
           "code": "MM",
           "capital": "Naypyidaw",
           "population": 54409800,
@@ -654,7 +654,7 @@
         },
         {
           "name": "Nepal",
-          "status": "on",
+          "status": "off",
           "code": "NP",
           "capital": "Kathmandu",
           "population": 29136808,
@@ -662,7 +662,7 @@
         },
         {
           "name": "North Korea",
-          "status": "on",
+          "status": "off",
           "code": "KP",
           "capital": "Pyongyang",
           "population": 25778816,
@@ -670,7 +670,7 @@
         },
         {
           "name": "Oman",
-          "status": "on",
+          "status": "off",
           "code": "OM",
           "capital": "Muscat",
           "population": 5106626,
@@ -678,7 +678,7 @@
         },
         {
           "name": "Pakistan",
-          "status": "on",
+          "status": "off",
           "code": "PK",
           "capital": "Islamabad",
           "population": 220892340,
@@ -686,7 +686,7 @@
         },
         {
           "name": "Palestine",
-          "status": "on",
+          "status": "off",
           "code": "PS",
           "capital": "East Jerusalem (claimed)",
           "population": 5101414,
@@ -694,7 +694,7 @@
         },
         {
           "name": "Philippines",
-          "status": "on",
+          "status": "off",
           "code": "PH",
           "capital": "Manila",
           "population": 109581078,
@@ -702,7 +702,7 @@
         },
         {
           "name": "Qatar",
-          "status": "on",
+          "status": "off",
           "code": "QA",
           "capital": "Doha",
           "population": 2881053,
@@ -710,7 +710,7 @@
         },
         {
           "name": "Saudi Arabia",
-          "status": "on",
+          "status": "off",
           "code": "SA",
           "capital": "Riyadh",
           "population": 34813871,
@@ -718,7 +718,7 @@
         },
         {
           "name": "Singapore",
-          "status": "on",
+          "status": "off",
           "code": "SG",
           "capital": "Singapore",
           "population": 5850342,
@@ -726,7 +726,7 @@
         },
         {
           "name": "South Korea",
-          "status": "on",
+          "status": "off",
           "code": "KR",
           "capital": "Seoul",
           "population": 51269185,
@@ -734,7 +734,7 @@
         },
         {
           "name": "Sri Lanka",
-          "status": "on",
+          "status": "off",
           "code": "LK",
           "capital": "Sri Jayawardenepura Kotte",
           "population": 21413249,
@@ -742,7 +742,7 @@
         },
         {
           "name": "Syria",
-          "status": "on",
+          "status": "off",
           "code": "SY",
           "capital": "Damascus",
           "population": 17500658,
@@ -750,7 +750,7 @@
         },
         {
           "name": "Tajikistan",
-          "status": "on",
+          "status": "off",
           "code": "TJ",
           "capital": "Dushanbe",
           "population": 9537645,
@@ -758,7 +758,7 @@
         },
         {
           "name": "Thailand",
-          "status": "on",
+          "status": "off",
           "code": "TH",
           "capital": "Bangkok",
           "population": 69799978,
@@ -766,7 +766,7 @@
         },
         {
           "name": "Timor-Leste",
-          "status": "on",
+          "status": "off",
           "code": "TL",
           "capital": "Dili",
           "population": 1318445,
@@ -774,7 +774,7 @@
         },
         {
           "name": "Turkey",
-          "status": "on",
+          "status": "off",
           "code": "TR",
           "capital": "Ankara",
           "population": 84339067,
@@ -782,7 +782,7 @@
         },
         {
           "name": "Turkmenistan",
-          "status": "on",
+          "status": "off",
           "code": "TM",
           "capital": "Ashgabat",
           "population": 6031200,
@@ -790,7 +790,7 @@
         },
         {
           "name": "United Arab Emirates",
-          "status": "on",
+          "status": "off",
           "code": "AE",
           "capital": "Abu Dhabi",
           "population": 9890402,
@@ -798,7 +798,7 @@
         },
         {
           "name": "Uzbekistan",
-          "status": "on",
+          "status": "off",
           "code": "UZ",
           "capital": "Tashkent",
           "population": 33469203,
@@ -806,7 +806,7 @@
         },
         {
           "name": "Vietnam",
-          "status": "on",
+          "status": "off",
           "code": "VN",
           "capital": "Hanoi",
           "population": 97338579,
@@ -814,7 +814,7 @@
         },
         {
           "name": "Yemen",
-          "status": "on",
+          "status": "off",
           "code": "YE",
           "capital": "Sana'a",
           "population": 29825964,
@@ -829,7 +829,7 @@
       "countries": [
         {
           "name": "Albania",
-          "status": "on",
+          "status": "off",
           "code": "AL",
           "capital": "Tirana",
           "population": 2877797,
@@ -837,7 +837,7 @@
         },
         {
           "name": "Andorra",
-          "status": "on",
+          "status": "off",
           "code": "AD",
           "capital": "Andorra la Vella",
           "population": 77265,
@@ -845,7 +845,7 @@
         },
         {
           "name": "Austria",
-          "status": "on",
+          "status": "off",
           "code": "AT",
           "capital": "Vienna",
           "population": 9006398,
@@ -853,7 +853,7 @@
         },
         {
           "name": "Belarus",
-          "status": "on",
+          "status": "off",
           "code": "BY",
           "capital": "Minsk",
           "population": 9449323,
@@ -861,7 +861,7 @@
         },
         {
           "name": "Belgium",
-          "status": "on",
+          "status": "off",
           "code": "BE",
           "capital": "Brussels",
           "population": 11589623,
@@ -869,7 +869,7 @@
         },
         {
           "name": "Bosnia and Herzegovina",
-          "status": "on",
+          "status": "off",
           "code": "BA",
           "capital": "Sarajevo",
           "population": 3280819,
@@ -877,7 +877,7 @@
         },
         {
           "name": "Bulgaria",
-          "status": "on",
+          "status": "off",
           "code": "BG",
           "capital": "Sofia",
           "population": 6948445,
@@ -885,7 +885,7 @@
         },
         {
           "name": "Croatia",
-          "status": "on",
+          "status": "off",
           "code": "HR",
           "capital": "Zagreb",
           "population": 4105267,
@@ -893,7 +893,7 @@
         },
         {
           "name": "Cyprus",
-          "status": "on",
+          "status": "off",
           "code": "CY",
           "capital": "Nicosia",
           "population": 1207359,
@@ -901,7 +901,7 @@
         },
         {
           "name": "Czech Republic",
-          "status": "on",
+          "status": "off",
           "code": "CZ",
           "capital": "Prague",
           "population": 10708981,
@@ -909,7 +909,7 @@
         },
         {
           "name": "Denmark",
-          "status": "on",
+          "status": "off",
           "code": "DK",
           "capital": "Copenhagen",
           "population": 5792202,
@@ -917,7 +917,7 @@
         },
         {
           "name": "Estonia",
-          "status": "on",
+          "status": "off",
           "code": "EE",
           "capital": "Tallinn",
           "population": 1326535,
@@ -925,7 +925,7 @@
         },
         {
           "name": "Finland",
-          "status": "on",
+          "status": "off",
           "code": "FI",
           "capital": "Helsinki",
           "population": 5540720,
@@ -933,7 +933,7 @@
         },
         {
           "name": "France",
-          "status": "on",
+          "status": "off",
           "code": "FR",
           "capital": "Paris",
           "population": 65273511,
@@ -941,7 +941,7 @@
         },
         {
           "name": "Germany",
-          "status": "on",
+          "status": "off",
           "code": "DE",
           "capital": "Berlin",
           "population": 83783942,
@@ -949,7 +949,7 @@
         },
         {
           "name": "Greece",
-          "status": "on",
+          "status": "off",
           "code": "GR",
           "capital": "Athens",
           "population": 10423054,
@@ -957,7 +957,7 @@
         },
         {
           "name": "Hungary",
-          "status": "on",
+          "status": "off",
           "code": "HU",
           "capital": "Budapest",
           "population": 9660351,
@@ -965,7 +965,7 @@
         },
         {
           "name": "Iceland",
-          "status": "on",
+          "status": "off",
           "code": "IS",
           "capital": "Reykjavík",
           "population": 341243,
@@ -973,7 +973,7 @@
         },
         {
           "name": "Ireland",
-          "status": "on",
+          "status": "off",
           "code": "IE",
           "capital": "Dublin",
           "population": 4937786,
@@ -981,7 +981,7 @@
         },
         {
           "name": "Italy",
-          "status": "on",
+          "status": "off",
           "code": "IT",
           "capital": "Rome",
           "population": 60461826,
@@ -989,7 +989,7 @@
         },
         {
           "name": "Latvia",
-          "status": "on",
+          "status": "off",
           "code": "LV",
           "capital": "Riga",
           "population": 1886198,
@@ -997,7 +997,7 @@
         },
         {
           "name": "Liechtenstein",
-          "status": "on",
+          "status": "off",
           "code": "LI",
           "capital": "Vaduz",
           "population": 38128,
@@ -1005,7 +1005,7 @@
         },
         {
           "name": "Lithuania",
-          "status": "on",
+          "status": "off",
           "code": "LT",
           "capital": "Vilnius",
           "population": 2722289,
@@ -1013,7 +1013,7 @@
         },
         {
           "name": "Luxembourg",
-          "status": "on",
+          "status": "off",
           "code": "LU",
           "capital": "Luxembourg",
           "population": 625978,
@@ -1021,7 +1021,7 @@
         },
         {
           "name": "Malta",
-          "status": "on",
+          "status": "off",
           "code": "MT",
           "capital": "Valletta",
           "population": 441543,
@@ -1029,7 +1029,7 @@
         },
         {
           "name": "Moldova",
-          "status": "on",
+          "status": "off",
           "code": "MD",
           "capital": "Chișinău",
           "population": 4033963,
@@ -1037,7 +1037,7 @@
         },
         {
           "name": "Monaco",
-          "status": "on",
+          "status": "off",
           "code": "MC",
           "capital": "Monaco",
           "population": 39242,
@@ -1045,7 +1045,7 @@
         },
         {
           "name": "Montenegro",
-          "status": "on",
+          "status": "off",
           "code": "ME",
           "capital": "Podgorica",
           "population": 628066,
@@ -1053,7 +1053,7 @@
         },
         {
           "name": "Netherlands",
-          "status": "on",
+          "status": "off",
           "code": "NL",
           "capital": "Amsterdam",
           "population": 17134872,
@@ -1061,7 +1061,7 @@
         },
         {
           "name": "North Macedonia",
-          "status": "on",
+          "status": "off",
           "code": "MK",
           "capital": "Skopje",
           "population": 2083374,
@@ -1069,7 +1069,7 @@
         },
         {
           "name": "Norway",
-          "status": "on",
+          "status": "off",
           "code": "NO",
           "capital": "Oslo",
           "population": 5421241,
@@ -1077,7 +1077,7 @@
         },
         {
           "name": "Poland",
-          "status": "on",
+          "status": "off",
           "code": "PL",
           "capital": "Warsaw",
           "population": 37846611,
@@ -1085,7 +1085,7 @@
         },
         {
           "name": "Portugal",
-          "status": "on",
+          "status": "off",
           "code": "PT",
           "capital": "Lisbon",
           "population": 10196709,
@@ -1093,7 +1093,7 @@
         },
         {
           "name": "Romania",
-          "status": "on",
+          "status": "off",
           "code": "RO",
           "capital": "Bucharest",
           "population": 19237691,
@@ -1101,7 +1101,7 @@
         },
         {
           "name": "Russia",
-          "status": "on",
+          "status": "off",
           "code": "RU",
           "capital": "Moscow",
           "population": 145934462,
@@ -1109,7 +1109,7 @@
         },
         {
           "name": "San Marino",
-          "status": "on",
+          "status": "off",
           "code": "SM",
           "capital": "San Marino",
           "population": 33931,
@@ -1117,7 +1117,7 @@
         },
         {
           "name": "Serbia",
-          "status": "on",
+          "status": "off",
           "code": "RS",
           "capital": "Belgrade",
           "population": 8737371,
@@ -1125,7 +1125,7 @@
         },
         {
           "name": "Slovakia",
-          "status": "on",
+          "status": "off",
           "code": "SK",
           "capital": "Bratislava",
           "population": 5459642,
@@ -1133,7 +1133,7 @@
         },
         {
           "name": "Slovenia",
-          "status": "on",
+          "status": "off",
           "code": "SI",
           "capital": "Ljubljana",
           "population": 2078938,
@@ -1141,7 +1141,7 @@
         },
         {
           "name": "Spain",
-          "status": "on",
+          "status": "off",
           "code": "ES",
           "capital": "Madrid",
           "population": 46754778,
@@ -1149,7 +1149,7 @@
         },
         {
           "name": "Sweden",
-          "status": "on",
+          "status": "off",
           "code": "SE",
           "capital": "Stockholm",
           "population": 10099265,
@@ -1157,7 +1157,7 @@
         },
         {
           "name": "Switzerland",
-          "status": "on",
+          "status": "off",
           "code": "CH",
           "capital": "Bern",
           "population": 8654622,
@@ -1165,7 +1165,7 @@
         },
         {
           "name": "Ukraine",
-          "status": "on",
+          "status": "off",
           "code": "UA",
           "capital": "Kyiv",
           "population": 43733762,
@@ -1173,7 +1173,7 @@
         },
         {
           "name": "United Kingdom",
-          "status": "on",
+          "status": "off",
           "code": "GB",
           "capital": "London",
           "population": 67886011,
@@ -1181,7 +1181,7 @@
         },
         {
           "name": "Vatican City",
-          "status": "on",
+          "status": "off",
           "code": "VA",
           "capital": "Vatican City",
           "population": 801,
@@ -1196,7 +1196,7 @@
       "countries": [
         {
           "name": "Antigua and Barbuda",
-          "status": "on",
+          "status": "off",
           "code": "AG",
           "capital": "Saint John's",
           "population": 97929,
@@ -1204,7 +1204,7 @@
         },
         {
           "name": "Bahamas",
-          "status": "on",
+          "status": "off",
           "code": "BS",
           "capital": "Nassau",
           "population": 393244,
@@ -1212,7 +1212,7 @@
         },
         {
           "name": "Barbados",
-          "status": "on",
+          "status": "off",
           "code": "BB",
           "capital": "Bridgetown",
           "population": 287375,
@@ -1220,7 +1220,7 @@
         },
         {
           "name": "Belize",
-          "status": "on",
+          "status": "off",
           "code": "BZ",
           "capital": "Belmopan",
           "population": 397628,
@@ -1228,7 +1228,7 @@
         },
         {
           "name": "Canada",
-          "status": "on",
+          "status": "off",
           "code": "CA",
           "capital": "Ottawa",
           "population": 37742154,
@@ -1236,7 +1236,7 @@
         },
         {
           "name": "Costa Rica",
-          "status": "on",
+          "status": "off",
           "code": "CR",
           "capital": "San José",
           "population": 5094118,
@@ -1244,7 +1244,7 @@
         },
         {
           "name": "Cuba",
-          "status": "on",
+          "status": "off",
           "code": "CU",
           "capital": "Havana",
           "population": 11326616,
@@ -1252,7 +1252,7 @@
         },
         {
           "name": "Dominica",
-          "status": "on",
+          "status": "off",
           "code": "DM",
           "capital": "Roseau",
           "population": 71986,
@@ -1260,7 +1260,7 @@
         },
         {
           "name": "Dominican Republic",
-          "status": "on",
+          "status": "off",
           "code": "DO",
           "capital": "Santo Domingo",
           "population": 10847910,
@@ -1268,7 +1268,7 @@
         },
         {
           "name": "El Salvador",
-          "status": "on",
+          "status": "off",
           "code": "SV",
           "capital": "San Salvador",
           "population": 6486205,
@@ -1276,7 +1276,7 @@
         },
         {
           "name": "Grenada",
-          "status": "on",
+          "status": "off",
           "code": "GD",
           "capital": "Saint George's",
           "population": 112523,
@@ -1284,7 +1284,7 @@
         },
         {
           "name": "Guatemala",
-          "status": "on",
+          "status": "off",
           "code": "GT",
           "capital": "Guatemala City",
           "population": 17915568,
@@ -1292,7 +1292,7 @@
         },
         {
           "name": "Haiti",
-          "status": "on",
+          "status": "off",
           "code": "HT",
           "capital": "Port-au-Prince",
           "population": 11402528,
@@ -1300,7 +1300,7 @@
         },
         {
           "name": "Honduras",
-          "status": "on",
+          "status": "off",
           "code": "HN",
           "capital": "Tegucigalpa",
           "population": 9904607,
@@ -1308,7 +1308,7 @@
         },
         {
           "name": "Jamaica",
-          "status": "on",
+          "status": "off",
           "code": "JM",
           "capital": "Kingston",
           "population": 2961167,
@@ -1316,7 +1316,7 @@
         },
         {
           "name": "Mexico",
-          "status": "on",
+          "status": "off",
           "code": "MX",
           "capital": "Mexico City",
           "population": 128932753,
@@ -1324,7 +1324,7 @@
         },
         {
           "name": "Nicaragua",
-          "status": "on",
+          "status": "off",
           "code": "NI",
           "capital": "Managua",
           "population": 6624554,
@@ -1332,7 +1332,7 @@
         },
         {
           "name": "Panama",
-          "status": "on",
+          "status": "off",
           "code": "PA",
           "capital": "Panama City",
           "population": 4314767,
@@ -1340,7 +1340,7 @@
         },
         {
           "name": "Saint Kitts and Nevis",
-          "status": "on",
+          "status": "off",
           "code": "KN",
           "capital": "Basseterre",
           "population": 53199,
@@ -1348,7 +1348,7 @@
         },
         {
           "name": "Saint Lucia",
-          "status": "on",
+          "status": "off",
           "code": "LC",
           "capital": "Castries",
           "population": 183627,
@@ -1356,7 +1356,7 @@
         },
         {
           "name": "Saint Vincent and the Grenadines",
-          "status": "on",
+          "status": "off",
           "code": "VC",
           "capital": "Kingstown",
           "population": 110940,
@@ -1364,7 +1364,7 @@
         },
         {
           "name": "Trinidad and Tobago",
-          "status": "on",
+          "status": "off",
           "code": "TT",
           "capital": "Port of Spain",
           "population": 1399488,
@@ -1372,7 +1372,7 @@
         },
         {
           "name": "United States",
-          "status": "on",
+          "status": "off",
           "code": "US",
           "capital": "Washington, D.C.",
           "population": 331002651,
@@ -1387,7 +1387,7 @@
       "countries": [
         {
           "name": "Argentina",
-          "status": "on",
+          "status": "off",
           "code": "AR",
           "capital": "Buenos Aires",
           "population": 45195774,
@@ -1395,7 +1395,7 @@
         },
         {
           "name": "Bolivia",
-          "status": "on",
+          "status": "off",
           "code": "BO",
           "capital": "Sucre",
           "population": 11673021,
@@ -1403,7 +1403,7 @@
         },
         {
           "name": "Brazil",
-          "status": "on",
+          "status": "off",
           "code": "BR",
           "capital": "Brasília",
           "population": 212559417,
@@ -1411,7 +1411,7 @@
         },
         {
           "name": "Chile",
-          "status": "on",
+          "status": "off",
           "code": "CL",
           "capital": "Santiago",
           "population": 19116201,
@@ -1419,7 +1419,7 @@
         },
         {
           "name": "Colombia",
-          "status": "on",
+          "status": "off",
           "code": "CO",
           "capital": "Bogotá",
           "population": 50882891,
@@ -1427,7 +1427,7 @@
         },
         {
           "name": "Ecuador",
-          "status": "on",
+          "status": "off",
           "code": "EC",
           "capital": "Quito",
           "population": 17643054,
@@ -1435,7 +1435,7 @@
         },
         {
           "name": "Guyana",
-          "status": "on",
+          "status": "off",
           "code": "GY",
           "capital": "Georgetown",
           "population": 786552,
@@ -1443,7 +1443,7 @@
         },
         {
           "name": "Paraguay",
-          "status": "on",
+          "status": "off",
           "code": "PY",
           "capital": "Asunción",
           "population": 7132538,
@@ -1451,7 +1451,7 @@
         },
         {
           "name": "Peru",
-          "status": "on",
+          "status": "off",
           "code": "PE",
           "capital": "Lima",
           "population": 32971854,
@@ -1459,7 +1459,7 @@
         },
         {
           "name": "Suriname",
-          "status": "on",
+          "status": "off",
           "code": "SR",
           "capital": "Paramaribo",
           "population": 586632,
@@ -1467,7 +1467,7 @@
         },
         {
           "name": "Uruguay",
-          "status": "on",
+          "status": "off",
           "code": "UY",
           "capital": "Montevideo",
           "population": 3473730,
@@ -1475,7 +1475,7 @@
         },
         {
           "name": "Venezuela",
-          "status": "on",
+          "status": "off",
           "code": "VE",
           "capital": "Caracas",
           "population": 28435940,
@@ -1490,7 +1490,7 @@
       "countries": [
         {
           "name": "Australia",
-          "status": "on",
+          "status": "off",
           "code": "AU",
           "capital": "Canberra",
           "population": 25499884,
@@ -1498,7 +1498,7 @@
         },
         {
           "name": "Fiji",
-          "status": "on",
+          "status": "off",
           "code": "FJ",
           "capital": "Suva",
           "population": 896445,
@@ -1506,7 +1506,7 @@
         },
         {
           "name": "Kiribati",
-          "status": "on",
+          "status": "off",
           "code": "KI",
           "capital": "South Tarawa",
           "population": 119449,
@@ -1514,7 +1514,7 @@
         },
         {
           "name": "Marshall Islands",
-          "status": "on",
+          "status": "off",
           "code": "MH",
           "capital": "Majuro",
           "population": 59190,
@@ -1522,7 +1522,7 @@
         },
         {
           "name": "Micronesia",
-          "status": "on",
+          "status": "off",
           "code": "FM",
           "capital": "Palikir",
           "population": 115023,
@@ -1530,7 +1530,7 @@
         },
         {
           "name": "Nauru",
-          "status": "on",
+          "status": "off",
           "code": "NR",
           "capital": "Yaren",
           "population": 10824,
@@ -1538,7 +1538,7 @@
         },
         {
           "name": "New Zealand",
-          "status": "on",
+          "status": "off",
           "code": "NZ",
           "capital": "Wellington",
           "population": 4822233,
@@ -1546,7 +1546,7 @@
         },
         {
           "name": "Palau",
-          "status": "on",
+          "status": "off",
           "code": "PW",
           "capital": "Ngerulmud",
           "population": 18094,
@@ -1554,7 +1554,7 @@
         },
         {
           "name": "Papua New Guinea",
-          "status": "on",
+          "status": "off",
           "code": "PG",
           "capital": "Port Moresby",
           "population": 8947024,
@@ -1562,7 +1562,7 @@
         },
         {
           "name": "Samoa",
-          "status": "on",
+          "status": "off",
           "code": "WS",
           "capital": "Apia",
           "population": 198414,
@@ -1570,7 +1570,7 @@
         },
         {
           "name": "Solomon Islands",
-          "status": "on",
+          "status": "off",
           "code": "SB",
           "capital": "Honiara",
           "population": 686884,
@@ -1578,7 +1578,7 @@
         },
         {
           "name": "Tonga",
-          "status": "on",
+          "status": "off",
           "code": "TO",
           "capital": "Nuku'alofa",
           "population": 105695,
@@ -1586,7 +1586,7 @@
         },
         {
           "name": "Tuvalu",
-          "status": "on",
+          "status": "off",
           "code": "TV",
           "capital": "Funafuti",
           "population": 11792,
@@ -1594,7 +1594,7 @@
         },
         {
           "name": "Vanuatu",
-          "status": "on",
+          "status": "off",
           "code": "VU",
           "capital": "Port Vila",
           "population": 307145,
