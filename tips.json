@@ -5,22 +5,22 @@
       "status": "on",
       "posts": [
         {
-          "id": "t1",
-          "status": "on",
-          "date": "2026-12-20",
-          "title": "Cara menyusun itinerary pertama",
-          "title_en": "How to plan your first itinerary",
-          "link": "https://curatedbyvinc.com/tips/contoh-itinerary",
-          "image": ""
-        },
-        {
           "id": "t2",
           "status": "on",
-          "date": "2026-12-15",
           "title": "Daftar barang bawaan yang ringkas",
           "title_en": "A compact packing list",
           "link": "https://curatedbyvinc.com/tips/contoh-packing",
-          "image": ""
+          "image": "https://curatedbyvinc.com/wp-content/uploads/2026/12/marcus-ganahl-Opm5cKeMiCs-unsplash-scaled.jpg",
+          "date": "2026-12-15"
+        },
+        {
+          "id": "t1",
+          "status": "on",
+          "title": "Cara menyusun itinerary pertama",
+          "title_en": "How to plan your first itinerary",
+          "link": "https://curatedbyvinc.com/tips/contoh-itinerary",
+          "image": "https://curatedbyvinc.com/wp-content/uploads/2026/12/braden-jarvis-prSogOoFmkw-unsplash-scaled.jpg",
+          "date": "2026-12-20"
         }
       ]
     },
@@ -31,11 +31,11 @@
         {
           "id": "t3",
           "status": "on",
-          "date": "2026-12-10",
           "title": "Kapan waktu terbaik memesan tiket",
           "title_en": "When to book your flights",
           "link": "https://curatedbyvinc.com/tips/contoh-tiket",
-          "image": ""
+          "image": "https://curatedbyvinc.com/wp-content/uploads/2026/12/wang-xi-RTrZvGlvlQc-unsplash-scaled.jpg",
+          "date": "2026-12-10"
         }
       ]
     }
