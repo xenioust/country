@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "trip highlights",
+    "title": "Discover the Island's Secrets",
+    "subtitle": "Waterfalls, temples, jungles and more",
+    "description": "Trek through green valleys and swim under hidden waterfalls.",
+    "image": "https://picsum.photos/seed/waterfall/600/840"
+  },
+  {
+    "tag": "culture",
+    "title": "Step Into Ancient Temples",
+    "subtitle": "Rituals, stone carvings and sunsets",
+    "description": "Meet local traditions at temples by the sea and in the hills.",
+    "image": "https://picsum.photos/seed/temple/600/840"
+  },
+  {
+    "tag": "adventure",
+    "title": "Wake Up Above the Clouds",
+    "subtitle": "Volcano hikes and crater views",
+    "description": "Start before dawn and watch the sun rise from the summit.",
+    "image": "https://picsum.photos/seed/volcano/600/840"
+  }
+]
